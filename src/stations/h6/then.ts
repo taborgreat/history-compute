@@ -1,0 +1,31 @@
+/** H6's Then panel: Tomlinson's @, UUCP, Usenet; every simplification; the sources. */
+import type { StationThen } from '../../contracts/station';
+
+export const THEN: StationThen = {
+  notes: [
+    'Late in 1971 Ray Tomlinson, at Bolt Beranek and Newman in Cambridge, joined two programs: SNDMSG, which left a message in another user’s mailbox file on the same computer, and CPYNET, which copied a file to another computer over the ARPANET. He sent the first message between two PDP-10s running TENEX that stood side by side, joined only through the network. To name a person on another machine he picked the @ sign, "to indicate that the user was ‘at’ some other host". The message itself was, he said, entirely forgettable: most likely QWERTYUIOP or something like it.',
+    'Most computers were never on the ARPANET. UUCP, Unix-to-Unix copy, written by Mike Lesk at Bell Labs in 1976 and rewritten with Dave Nowitz and Greg Chesson for the Seventh Edition of Unix (1978–79), let any Unix machine with a modem and an automatic calling unit dial another and copy files to it. Machines called each other at night, when long-distance calls were cheapest (AT&T took 60 % off its interstate rates from 11 pm to 8 am), and passed on whatever had queued in their spools during the day. By 1978, 82 Unix machines inside the Bell System used it, mostly to send out software.',
+    'Mail rode on it. An address listed the path, machine by machine, with a ! between each: birch!cedar!dogwood!friend. Each machine took the first name off and passed the rest on, at its next call. You had to know the whole path, and how often each machine called the next.',
+    'In 1979 two graduate students at Duke, Tom Truscott and Jim Ellis, used the same calls to spread discussion: Usenet. Steve Bellovin at the University of North Carolina wrote the first version as shell scripts, and Steve Daniel rewrote it in C (A News); the first machines were duke, unc and phs (Duke’s physiology department), and they told the world at the Usenix conference of January 1980. An article goes to every neighbour, which passes it to every neighbour of its own that hasn’t had it, and each machine keeps a history of the articles it has seen so that one coming round a second time is thrown away.',
+  ],
+  simplifications: [
+    'The four machines (alder, birch, cedar, dogwood), their users, places and telephone numbers are made up for the bench; they are small mail hosts with UUCP and news, not the whole of Unix (G5 builds that). Real UUCP sites were named for their machines and places (duke, unc, research, ucbvax).',
+    'UUCP is the shape of the Seventh Edition’s: a job in the spool is a data file (D.) and an execute file (X.); C. control files, the R and X commands, file sizes and restarts are left out. cron starts uucico at each machine’s hour in L.sys, and a call is made every night whether or not there is work (a poll). A machine on a call is tried again ten minutes later. uuxqt runs a job five seconds after both its files have come (the real one ran when the call was over).',
+    'The calling unit (a Bell 801) dials pulses at the dial’s own rate, 700 ms between digits (assumed). The exchange is a stand-in: it connects after 2.5 s and the far data set answers on the first ring. Calls are billed by the started minute at the day rate, 40 % off in the evening (5–11 pm) or 60 % off at night (11 pm–8 am), AT&T’s interstate direct-dial discounts of the late 1970s and early 1980s; the exact 1979 percentages were not confirmed.',
+    'The conversation follows Ian Lance Taylor’s description of UUCP: the login chat, then ^PShere (the older form, with no name), ^PS<name>, ^PROK, ^PPg, ^PUg, the g protocol’s INITA, INITB and INITC, the S command answered SY, the file, CY, and H answered HY (or HN, and the other machine becomes master), then CLOSE and OOOOOO. The chat waits 12 s for each string before sending a RETURN to have the far end say it again (L.sys’s "login:--login:"), and a garbled ROK or P is waited out rather than hung up on, which a real uucico would not do.',
+    'The g protocol: 64-byte data packets, short packets for less, a window of 3, every packet acknowledged by RR, a bad checksum answered by RJ and everything after the last good packet sent again; the header and checksum (igchecksum, and 0xAAAA − (sum ^ control)) as Taylor gives them. The 15-second timeout and the 8-second INIT retry are assumed; SRJ is not used.',
+    'Mail is carried as rmail did it: each machine adds itself to the "From … remote from …" line, so the return path grows (cedar!birch!alder!you). News is the A News form of 1979–80 (A and the article’s id, the newsgroups, the path, the date, the title, the body), passed by uux to rnews.',
+    'The modems are the modem part’s Bell 103s at 300 baud, wired in (no acoustic coupler); an ordinary line has a click a minute or so (assumed).',
+    '1971: the two TENEX machines and their IMP are drawn as plain network nodes, and SNDMSG with CPYNET as one message added to the MAILBOX file on BBN-TENEXB; H2 shows the IMP’s own workings.',
+    'The machines are scale models; the people are figurines.',
+  ],
+  sources: [
+    'Ray Tomlinson, "The First Network Email" (BBN, archived web page): SNDMSG, CPYNET, the @, QWERTYUIOP.',
+    'D. A. Nowitz and M. E. Lesk, "A Dial-Up Network of UNIX Systems", and D. A. Nowitz, "Uucp Implementation Description", Bell Laboratories, 1978, in the UNIX Programmer’s Manual, Seventh Edition, vol. 2.',
+    'Ian Lance Taylor, Taylor UUCP manual, "UUCP Protocol Internals": the session start, the commands, the g protocol’s packets, checksum and initialization.',
+    'Peter H. Salus, A Quarter Century of UNIX (Addison-Wesley, 1994), and "UUCP history" posts on the TUHS mailing list (March 2017): Lesk 1976, 82 Bell System machines by 1978, Version 7.',
+    'Michael Hauben and Ronda Hauben, Netizens: On the History and Impact of Usenet and the Internet (IEEE Computer Society Press, 1997): Truscott, Ellis, Bellovin, Daniel; duke, unc, phs; Usenix, January 1980.',
+    'M. R. Horton, RFC 850, "Standard for Interchange of USENET Messages" (June 1983), §2: an example of the older A format.',
+    'AT&T long-distance advertisements of the period: "60 % off 11 p.m. to 8 a.m., 40 % off 5 p.m. to 11 p.m." (interstate, direct dialled).',
+  ],
+};

@@ -1,0 +1,32 @@
+/** C1's Then panel: the people, the machine, every simplification, and the sources. */
+import type { StationThen } from '../../contracts/station';
+
+export const THEN: StationThen = {
+  notes: [
+    '**Lyon, the silk city.** Weaving a figured silk meant lifting a different set of warp threads for every pick. On the drawloom a second person, the draw boy, stood at the side of the loom and pulled the cords for each pick by hand, following the pattern. Joseph-Marie Jacquard (born in Lyon in 1752) built a machine that did the draw boy’s work from a chain of punched cards; it was patented in 1804 and in 1806 the city of Lyon bought the rights. By 1812 there were about 11,000 in use in France.',
+    '**What he built on.** Basile Bouchon (1725) pressed a band of pierced paper against a row of needles; Jean-Baptiste Falcon (1728) used separate cards on a square prism; Jacques de Vaucanson (1740s) made the loom work itself, with a pierced cylinder. Jacquard put the needles and hooks in eight rows (Vaucanson had two), perforated all four faces of Falcon’s prism, and laced the cards into an endless chain, so one weaver could work a pattern of any length.',
+    '**The head, as built.** A 400-hook machine has 400 needles in rows of eight, a spring box behind them, and a griffe of eight blades; the card cylinder is a square wooden prism with brass pegs that hold each card square by its peg holes, swung in against the needle board and turned a quarter by a catch as it swings out (Nelson 1909). Each hook usually lifted several threads through its harness cords, so the figure repeated across the cloth.',
+    '**The store of holes.** In 1839 the Lyon firm of Didier, Petit et Cie had Michel-Marie Carquillat weave a portrait of Jacquard in silk from about 24,000 cards. Charles Babbage owned one, and borrowed the cards for his Analytical Engine (C2). Ada Lovelace: "the Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves."',
+  ],
+  simplifications: [
+    'The loom has 16 hooks, one per warp thread, in two short rows of eight. Real heads had hundreds of hooks (a 400 machine: 400 needles in rows of eight, plus a few spare for the selvedges), and each hook usually lifted several threads through a harness of cords and a comber board, so the pattern repeated across the cloth.',
+    'The loom is a tabletop model, about a third the size of a hand loom, and its 16 threads are spread wide so you can see each one; the weaver is a figure to that scale. A real silk ribbon has many threads to the millimetre.',
+    'The cards are cut to the French index (Posselt 1888: 2 5/16 in wide, holes about a quarter inch apart, 3/8 in peg holes) but have only two short rows, so they are nearly square. The lacing is drawn as small holes; the cords are not.',
+    'One pick takes 1.25 s (48 picks a minute): ASSUMED, from a modern estimate for a hand Jacquard loom; no period figure was found. Its phases (the cylinder in, the griffe up, the cylinder out and turning, the shuttle, the beat, the griffe down) are spread over the pick in proportions that are also assumed.',
+    'The needles feel the whole card at the moment the cylinder presses it (the punched-card part’s reader, all at once). A needle meeting card is pushed back and pushes its hook off the griffe blade; the hook’s bend, the needle’s eye and the springs are drawn simply, and the catch that turns the prism is not drawn.',
+    'Every hole lifts its thread over the weft, so the face of the cloth shows the warp there and the weft elsewhere. The cloth is a grid of picks and threads: tension, take-up, broken threads and lost picks are not modelled. A card with no hole lifts nothing, which would leave no shed for the shuttle; the Bench weaves it anyway and says so in the Paper lens.',
+    'The letters are the Bench’s own alphabet, five squares by seven, drawn two picks by two threads a square and read along the ribbon (as on woven name ribbons). The ground weaves offered (a five-end satin, tabby, or none) are common weaves chosen for the Bench; a real designer chose the ground for the cloth.',
+    'Cutting the cards: the card cutter drives a punch through two drilled steel plates, a hole at a time (the oldest method in Posselt 1888); 0.6 s to set the punch, 0.9 s to drive it, 6 s to put a card in and take it out are ASSUMED. Later card cutters used a "piano" machine that punched a row of eight at a stroke from the design. A wrong hole is covered with a paper patch: assumed practice.',
+    'Your friend lives 2 km away across Lyon; you walk the ribbon over at the walking pace of core/carry.ts (30 km a day). The scene is set in Lyon in 1806.',
+  ],
+  sources: [
+    'E. A. Posselt, *The Jacquard Machine Analyzed and Explained* (Philadelphia, 1888): the needle board, the cylinder and its pegs, Jacquard cards (a 200 machine’s card 9 5/8 × 2 5/16 in, 26 rows of 8 holes; lacing frames), card stamping by hand between two perforated steel plates, piano card stamping machines.',
+    'H. William Nelson, *Jacquard Machines* (American School of Correspondence, Chicago, 1909): the single-lift machine, 400 hooks and needles in rows of eight, the spring box, the griffe of eight blades, the needle board, the swing cylinder turned by a catch, 90–130 picks a minute on power looms.',
+    'Wikipedia, "Jacquard machine": the 1804 patent; Bouchon (1725), Falcon (1728), Vaucanson; the draw boy; eight rows of needles where Vaucanson had two; the cards laced into a chain; the 1839 portrait from 24,000 cards, owned by Babbage.',
+    'Encyclopaedia Britannica, "Joseph-Marie Jacquard": born in Lyon in 1752; about 11,000 Jacquard looms in France by 1812.',
+    'James Essinger, *Jacquard’s Web: How a Hand-Loom Led to the Birth of the Information Age* (Oxford, 2004).',
+    'D. W. Jones, "Punched Cards: A brief illustrated technical history" (University of Iowa): Jacquard cards of other sizes (9 × 1.25 × 1/16 in), strung together on cords.',
+    'historyofinformation.com, "The Jacquard chromolithograph / woven portrait of Jacquard": Carquillat, Didier, Petit et Cie, 24,000 cards, and the estimate of about 48 picks a minute for a Jacquard loom.',
+    'A. A. Lovelace, Note A to her translation of L. F. Menabrea, "Sketch of the Analytical Engine" (Taylor’s *Scientific Memoirs*, vol. 3, 1843): "weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves."',
+  ],
+};

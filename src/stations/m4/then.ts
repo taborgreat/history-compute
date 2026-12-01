@@ -1,0 +1,33 @@
+/** M4's Then panel: every simplification, named, and the sources for the rules and the numbers. */
+import type { StationThen } from '../../contracts/station';
+
+export const THEN: StationThen = {
+  notes: [
+    'Bede (about 673–735), a monk of the twin monastery of Wearmouth and Jarrow in Northumbria, finished *De temporum ratione* (The Reckoning of Time) in 725. It teaches the computus from finger-reckoning to the 532-year Easter cycle, and carries Dionysius Exiguus’s Easter table on. Northumbria had argued over Easter until the Synod of Whitby (664) took the Roman reckoning; about 710 Bede’s abbot Ceolfrith wrote to Nechtan, king of the Picts, explaining it, and Iona took it in 716 (Bede, *Ecclesiastical History* V.21–22).',
+    'The bench’s rules give the Julian (Alexandrian) Easter that every church in the West kept from the 8th century to the Gregorian reform of 1582, and that the Orthodox churches still keep: the same 19 Paschal moons every cycle, the same dates every 532 years.',
+    'The Rule of St Benedict (ch. 8) sets the night office in winter, from 1 November to Easter, at "the eighth hour of the night": the night from sunset to sunrise in twelve equal hours, so a winter night-hour at Jarrow is about 79 minutes. Ch. 47 makes waking the brothers the abbot’s charge, or a careful brother’s. Monks also told the night hours by the stars (Gregory of Tours, *De cursu stellarum*, 6th century) and by candles and psalms. Jocelin of Brakelond records Bury St Edmunds’s clock that "struck before the hour of matins", and the monks running "some to the well and some to the clock" for water when the shrine caught fire in 1198: a water clock with an alarm.',
+  ],
+  simplifications: [
+    'The computus is worked by its arithmetic rules (the golden number, the epact, the concurrent, luna XIIII and the following Sunday), the form Bede gives as "arguments"; the table method reads the same dates from the 19-year cycle. Bede finds the weekday of luna XIIII with a "regular" for each year of the cycle added to the concurrent; the bench counts on from 24 March instead, which is the same sum. Indictions are shown in the table; the lunar cycle, the regulars for every month and the 532-year cycle are left out.',
+    'The moon is the ecclesiastical moon of the tables, as it was for the computists, not the moon in the sky: by Bede’s day the tables ran about a day behind the real moon, and the equinox they fixed on 21 March had slipped to about 17 March.',
+    'The computist sets each step’s number out on a counting board, as the spec’s bench has one. Bede himself teaches reckoning on the fingers (Reckoning of Time, ch. 1); a board with lines and counters is better attested in Europe from Gerbert’s abacus in the late 10th century. The arithmetic is the same. Each step’s time (10–60 seconds) is assumed: no figure survives.',
+    'Dates are written the Roman way (VIIII kal. Apr.) with additive numerals as medieval tables wrote them, and also in the modern way. Years are anni Domini, as Bede used them.',
+    'The water clock is an outflow pot by Torricelli’s law with a constant discharge coefficient (0.6). A hole under a millimetre wide would really also be slowed by the water’s viscosity, and could silt up. The pot is 30 cm across and 30 cm deep (or wider at the top, as at Karnak), filled to 28 cm, and its hole is bored so the full pot runs dry at dawn on the first night.',
+    'The pot is marked in twelve even steps by default, as if the water fell steadily. "Marks by the sundial" are where the level really stood after each twelfth of the run: the calibration a maker could find by trial against a sundial by day.',
+    'Whether and how early monastic water clocks woke anyone is not known in detail before the 11th–12th centuries. The bench’s alarm (a float whose cord releases a weight onto a bell when the level reaches the set mark) is a plausible reconstruction, not a surviving design. The sacristan’s 3 minutes to ring the house bell, 5 minutes to the church and 75 minutes for the night office are assumed.',
+    'Sunset and sunrise come from a simple formula for the sun’s declination at Jarrow’s latitude (54.98° N), in local solar time, with the usual 50′ for refraction; the Julian date of 725 is moved to the sun’s calendar (4 days). Good to a few minutes.',
+    'The letter is written at 750 letters an hour (12.5 a minute, spaces taking no time), the pace M3’s copyist keeps, and carried 90 km by a messenger on foot at 30 km a day, setting out at 8 in the morning. The letter from Lindisfarne is made up for the bench; Bede did answer questions of reckoning by letter (to Plegwin in 708, to Helmwald, to Wicthed on the equinox).',
+    'The monks are figurines, smaller than the pot, the board and the page in front of them.',
+  ],
+  sources: [
+    'Bede, *The Reckoning of Time* (De temporum ratione, 725), translated with introduction and notes by Faith Wallis (Liverpool University Press, Translated Texts for Historians 29, 1999): the 19-year cycle, epacts counted on 22 March, concurrents counted on 24 March, the Paschal terms, the Easter table, and the letters to Plegwin, Helmwald and Wicthed.',
+    'The table of Julian Paschal full moons by golden number (5 Apr, 25 Mar, 13 Apr … 17 Apr), and Jean Meeus, *Astronomical Algorithms* (1991), p. 69, for the Julian Easter algorithm used to check the bench’s rules: in "Date of Easter", Wikipedia (2025).',
+    'Published Julian (Orthodox) Easter dates 2016–2030, as given in "List of dates for Easter", Wikipedia (2025), from which the tests check the computus.',
+    'The Rule of St Benedict, chapters 8 and 47 (winter: rising at the eighth hour of the night, 1 November to Easter; signalling the hours).',
+    'Jocelin of Brakelond, *Chronicle of the Abbey of Bury St Edmunds* (the fire of 1198: "the clock struck before the hour of matins"; "some to the well and some to the clock").',
+    'Evangelista Torricelli, *De motu gravium* (1644): the speed of water leaving a hole, √(2gh). The Karnak clepsydra (reign of Amenhotep III, about 1400 BCE) for the tapered pot.',
+    'Gerhard Dohrn-van Rossum, *History of the Hour: Clocks and Modern Temporal Orders* (Chicago, 1996): monastic timekeeping, water clocks and alarms.',
+    'Writing pace: Michael Gullick, "How fast did scribes write? Evidence from Romanesque manuscripts", in L. L. Brownrigg (ed.), *Making the Medieval Book: Techniques of Production* (1995), pp. 39–58: about 25 lines of 30 letters an hour (Donald Jackson’s pace), as at M3; colophons and contracts give about two leaves a day (J.-B. Camps, J. Randon-Furling and U. Godreau, arXiv 2505.19246, 2025).',
+    'Walking pace: src/core/carry.ts (Herodotus 5.53: 150 stades, about 27 km, a day).',
+  ],
+};

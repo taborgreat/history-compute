@@ -1,0 +1,32 @@
+/* F4's own bits. Everything else uses the shared .hud-* and .ctl-* classes. */
+.stage-label.f4-tag { font-size: 10.5px; background: rgba(20, 18, 15, 0.62); }
+.stage-label.f4-tag.dim { color: #cfc6b4; font-size: 10px; }
+.stage-label.f4-tag.phase { font-size: 11px; color: #ffd9a0; border-color: #ffb347; font-family: var(--mono); }
+.hud-panel.f4-hud { max-width: 330px; gap: 3px; padding: 8px 10px; }
+.hud-panel.f4-hud .hud-readout { font-size: 12px; }
+.hud-panel.f4-hud .hud-value { white-space: normal; text-align: right; font-family: var(--sans, system-ui); }
+.hud-panel.f4-hud .f4-sub { margin-top: 6px; }
+.hud-panel.f4-hud .f4-cmp { font-size: 12px; line-height: 1.4; margin: 6px 0 2px; max-width: 300px; color: var(--panel-ink); }
+.hud-panel.f4-hud .f4-btns { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+
+.f4-code { display: flex; flex-direction: column; gap: 14px; max-width: 1280px; }
+.f4-code .f4-cols { display: grid; grid-template-columns: minmax(560px, 1.2fr) minmax(380px, 1fr); gap: 10px 24px; align-items: start; }
+.f4-code .f4-row { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+.f4-code .f4-note { font-size: 12.5px; color: var(--panel-dim); line-height: 1.5; max-width: 720px; }
+.f4-words { border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+.f4-words th { text-align: left; font-weight: 500; color: var(--panel-dim); padding: 2px 6px; border-bottom: 1px solid var(--panel-line); font-family: var(--sans, system-ui); font-size: 11px; }
+.f4-words td { padding: 2px 6px; white-space: nowrap; vertical-align: top; }
+.f4-words td.byte { border-left: 1px solid var(--panel-line); text-align: center; }
+.f4-words td.byte .a { display: block; font-size: 9.5px; color: var(--panel-dim); }
+.f4-words td.byte .c { display: block; color: #e0a46a; }
+.f4-words tr.focus td { background: rgba(255, 179, 71, 0.14); }
+.f4-cmp-table { border-collapse: collapse; font-size: 12.5px; }
+.f4-cmp-table th, .f4-cmp-table td { padding: 3px 10px; text-align: right; border-bottom: 1px solid var(--panel-line); }
+.f4-cmp-table th:first-child, .f4-cmp-table td:first-child { text-align: left; color: var(--panel-dim); }
+.f4-cmp-table td { font-family: var(--mono); }
+.f4-regs { font-family: var(--mono); font-size: 11.5px; display: grid; grid-template-columns: repeat(4, auto); gap: 1px 14px; margin-bottom: 8px; }
+.f4-hud-table { border-collapse: collapse; font-size: 12px; width: 100%; }
+.f4-hud-table th { text-align: left; font-weight: 500; color: var(--panel-dim); padding: 1px 8px 1px 0; }
+.f4-hud-table tr:first-child th { color: var(--brass-2, #e3c27a); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+.f4-hud-table td { text-align: right; padding: 1px 0 1px 10px; font-family: var(--mono); white-space: nowrap; }
+.stage-label.f4-tag.step { font-size: 10.5px; color: #bfe9c4; border-color: #7ee081; max-width: 360px; white-space: normal; }

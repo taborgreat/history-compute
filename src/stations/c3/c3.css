@@ -1,0 +1,19 @@
+/* C3's HUD and Code lens. Everything else uses the shared .hud-* and ctl-* classes. */
+.hud-panel.c3-hud { max-width: 340px; gap: 5px; padding: 8px 10px; }
+.hud-panel.c3-hud .hud-readout { font-size: 12px; }
+.c3-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.c3-row .btn.small { padding: 3px 8px; font-size: 12px; }
+.c3-hint { font-size: 11px; color: var(--panel-dim, #aaa); line-height: 1.35; }
+
+.c3-code { display: flex; flex-direction: column; gap: 12px; max-width: 1500px; }
+.c3-code .c3-cols { display: grid; grid-template-columns: minmax(460px, 1.15fr) minmax(400px, 1fr); gap: 8px 26px; align-items: start; }
+@media (max-width: 1100px) { .c3-code .c3-cols { grid-template-columns: 1fr; } }
+.c3-code .ctl-section { max-width: none; }
+.c3-code p { font-size: 13px; line-height: 1.5; margin: 4px 0; }
+.c3-code h5 { margin: 10px 0 4px; font-size: 12.5px; color: var(--panel-dim, #aaa); font-weight: 600; }
+.c3-code .c3-note { font-size: 12px; color: var(--panel-dim, #aaa); margin: 4px 0; }
+.c3-code .c3-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.c3-code .c3-scroll { overflow: auto; max-width: 100%; border-radius: 6px; display: inline-block; }
+.c3-code .c3-table { border-collapse: collapse; font-size: 12px; margin-top: 6px; }
+.c3-code .c3-table th, .c3-code .c3-table td { padding: 2px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); text-align: left; }
+.c3-code .c3-table select { max-width: 320px; font-size: 12px; }

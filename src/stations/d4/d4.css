@@ -1,0 +1,22 @@
+/* D4's own bits. Everything else uses the shared classes. */
+.stage-label.d4-tag { font-size: 10.5px; padding: 1px 6px; }
+.stage-label.d4-title { font-size: 12px; font-weight: 600; letter-spacing: 0.03em; }
+.stage-label.d4-word { font-size: 10px; padding: 0 5px; font-family: var(--mono); }
+.stage-label.d4-word.reg { border-color: #7ee081; color: #c9f5cb; }
+.stage-label.d4-field { font-size: 9px; padding: 0 4px; opacity: 0.85; background: transparent; border: 0; color: #f0d58a; }
+.hud-panel.d4-hud { max-width: 320px; gap: 4px; padding: 8px 10px; }
+.hud-panel.d4-hud .hud-readout { font-size: 12px; }
+.d4-legend { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.d4-legend span.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.d4-code { display: flex; flex-direction: column; gap: 14px; max-width: 1240px; }
+.d4-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 6px 28px; align-items: start; }
+.d4-cols .ctl-section { max-width: none; }
+.d4-code-head { font-size: 11.5px; color: var(--panel-dim); margin: 2px 0 4px 44px; white-space: pre; }
+.d4-readout { font-size: 13px; color: var(--brass-2); margin-top: 6px; }
+.d4-grid { max-height: 320px; overflow: auto; }
+.d4-sheet { display: flex; flex-direction: column; gap: 1px; font-size: 12.5px; max-height: 300px; overflow: auto; }
+.d4-entry { display: grid; grid-template-columns: 1fr 60px; gap: 6px; color: var(--panel-dim); }
+.d4-entry.head { color: var(--panel-ink); font-weight: 600; margin-top: 6px; }
+.d4-entry.ok { color: #7ee081; }
+.d4-entry.bad { color: #ff5a5a; }
+.d4-figs p { font-size: 12.5px; line-height: 1.5; margin: 4px 0; }

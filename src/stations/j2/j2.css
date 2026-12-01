@@ -1,0 +1,30 @@
+/* J2's own bits. Everything else uses the shared .hud-* and .ctl-* classes. */
+.hud-panel.j2-hud { max-width: 330px; gap: 3px; padding: 8px 10px; }
+.hud-panel.j2-hud .hud-readout { font-size: 12px; }
+.hud-panel.j2-hud .hud-readout span:last-child { font-family: var(--mono); }
+.hud-panel.j2-hud .j2-tip { font-size: 11px; color: var(--panel-dim); line-height: 1.4; max-width: 310px; }
+
+.j2-code { display: flex; flex-direction: column; gap: 14px; max-width: 1240px; }
+.j2-code .j2-cols { display: grid; grid-template-columns: minmax(420px, auto) 1fr; gap: 10px 26px; align-items: start; }
+.j2-code .j2-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 4px 0; }
+.j2-code .j2-note { font-size: 12.5px; color: var(--panel-dim); line-height: 1.5; max-width: 640px; margin: 4px 0; }
+.j2-code .j2-note.warn { color: #ffb38a; }
+.j2-code .j2-bytes { font-size: 11.5px; color: #9dd7ff; word-break: break-all; max-width: 620px; }
+.j2-code .j2-banner-input { width: 100%; max-width: 620px; font-size: 13px; background: #15171a; color: #e8e2d2; border: 1px solid var(--panel-line); border-radius: 4px; padding: 6px 8px; }
+.j2-code .j2-cells { width: 100%; max-width: 560px; border-radius: 4px; }
+.j2-words { border-collapse: collapse; font-family: var(--mono); font-size: 11.5px; }
+.j2-words th { color: var(--panel-dim); font-weight: 500; padding: 1px 4px; font-size: 10.5px; }
+.j2-words td { padding: 1px 4px; cursor: pointer; border: 1px solid transparent; }
+.j2-words td.prog { color: #e2c27a; }
+.j2-words td.banner { color: #9dd7ff; }
+.j2-words td.zero { opacity: 0.55; }
+.j2-words td.diff { background: rgba(255, 90, 90, 0.22); opacity: 1; }
+.j2-words td.sel { border-color: #ffb347; }
+.j2-listing { border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+.j2-listing th { text-align: left; font-weight: 500; color: var(--panel-dim); padding: 2px 8px; border-bottom: 1px solid var(--panel-line); font-size: 11px; }
+.j2-listing td { padding: 1px 8px; white-space: pre; }
+.j2-listing td.bytes { color: #9dffb8; }
+.j2-listing td.cmt { color: var(--panel-dim); white-space: normal; font-family: var(--sans, system-ui); }
+.j2-listing tr.pc td { background: rgba(255, 179, 71, 0.16); }
+.j2-listing tr.pc td:first-child { box-shadow: inset 3px 0 0 #ffb347; }
+.j2-out { font-family: var(--mono); font-size: 12.5px; white-space: pre; background: #f2ecdc; color: #1d1a16; padding: 8px 10px; border-radius: 4px; max-height: 200px; overflow: auto; }

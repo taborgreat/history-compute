@@ -1,0 +1,19 @@
+.j1-tag { font-size: 11px; padding: 2px 6px; border-radius: 4px; background: rgba(20, 18, 15, 0.72); color: #f2ead8; white-space: nowrap; }
+.j1-tag.dim { opacity: 0.85; font-size: 10px; }
+.j1-tag.phase { background: rgba(255, 179, 71, 0.85); color: #1a140c; font-weight: 600; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.j1-hud { min-width: 250px; }
+.j1-tip { font-size: 11px; opacity: 0.8; margin-top: 6px; max-width: 280px; }
+.j1-code { display: flex; flex-direction: column; gap: 10px; }
+.j1-cols { display: grid; grid-template-columns: minmax(380px, 1.25fr) minmax(300px, 1fr); gap: 14px; align-items: start; }
+.j1-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+.j1-note { font-size: 12px; opacity: 0.85; margin: 4px 0; max-width: 70ch; }
+.j1-table { border-collapse: collapse; font-size: 12px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.j1-table th, .j1-table td { padding: 2px 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); text-align: left; vertical-align: top; }
+.j1-table th { opacity: 0.7; font-weight: 500; }
+.j1-table td.cmt { font-family: inherit; opacity: 0.8; white-space: normal; }
+.j1-table tr.pc td { background: rgba(255, 179, 71, 0.2); }
+.j1-table tr.hi td { background: rgba(126, 224, 129, 0.15); }
+.j1-regs { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 4px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; }
+.j1-regs div { background: rgba(255, 255, 255, 0.05); border-radius: 4px; padding: 3px 5px; }
+.j1-regs b { display: block; font-weight: 500; opacity: 0.65; font-size: 10px; }
+.j1-errors { color: #ff8a7a; font-size: 12px; }

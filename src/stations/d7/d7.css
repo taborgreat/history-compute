@@ -1,0 +1,28 @@
+/* D7's own bits. Everything else uses the shared classes. */
+.stage-label.d7-tag { font-size: 10.5px; padding: 1px 6px; }
+.stage-label.d7-unit { font-size: 10px; padding: 0 5px; opacity: 0.9; }
+.stage-label.d7-title { font-size: 12px; font-weight: 600; letter-spacing: 0.03em; }
+.hud-panel.d7-hud { max-width: 330px; gap: 4px; padding: 8px 10px; }
+.hud-panel.d7-hud .hud-readout { font-size: 12px; }
+.hud-panel.d7-hud .btn { font-size: 12px; }
+.d7-table { font-size: 11.5px; line-height: 1.3; margin: 0; max-height: 220px; overflow: auto; }
+.d7-legend { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.d7-legend span.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.d7-code { display: flex; flex-direction: column; gap: 14px; max-width: 1320px; }
+.d7-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 6px 28px; align-items: start; }
+.d7-cols .ctl-section { max-width: none; }
+.d7-p { font-size: 12.5px; line-height: 1.5; margin: 4px 0 8px; }
+.d7-tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; align-items: center; }
+.d7-clocks { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; font-size: 13px; margin: 6px 0; }
+.d7-clocks .big { font-size: 15px; color: var(--brass-2, #e8c070); }
+.d7-acc { border-collapse: collapse; font-size: 11.5px; margin: 4px 0 10px; }
+.d7-acc th, .d7-acc td { padding: 1px 5px; border-bottom: 1px solid rgba(255, 255, 255, 0.06); text-align: left; }
+.d7-acc select, .d7-sw select, .d7-sw input { background: rgba(0, 0, 0, 0.3); color: var(--panel-ink, #eee); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 3px; font-size: 11.5px; padding: 0 2px; }
+.d7-acc td.on { color: #7ee081; }
+.d7-sw { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; align-items: center; margin: 4px 0 10px; }
+.d7-sw input[type='number'] { width: 46px; }
+.d7-sw input.digits { width: 110px; font-family: monospace; }
+.d7-jobs { font-size: 12px; margin: 4px 0; padding-left: 18px; max-height: 180px; overflow: auto; }
+.d7-jobs li.busy { color: #ffd27a; }
+.d7-steps { font-size: 12px; line-height: 1.45; margin: 4px 0; padding-left: 18px; }
+.d7-cards { font-size: 12px; line-height: 1.3; max-height: 260px; overflow: auto; background: rgba(0, 0, 0, 0.25); padding: 6px 8px; border-radius: 4px; }

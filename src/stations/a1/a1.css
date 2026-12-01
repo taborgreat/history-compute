@@ -1,0 +1,38 @@
+/* A1 · the optical telegraph: labels and panels */
+.stage-label.a1-place { font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; background: rgba(20, 18, 15, 0.62); }
+.stage-label.a1-place.small { font-size: 11px; font-weight: 500; opacity: 0.85; }
+.stage-label.a1-tag { font-size: 10.5px; }
+.stage-label.a1-tower-tag { font-size: 10px; padding: 1px 5px; font-family: var(--mono); }
+.stage-label.a1-eyepiece-label { font-size: 11px; color: #e9dcc0; border-color: #8a6a2c; white-space: nowrap; }
+
+.a1-panel { max-width: 360px; }
+.a1-panel .a1-msg { font-size: 13px; color: var(--brass-2, #e2c37a); }
+.a1-panel .a1-plan { display: grid; grid-template-columns: 62px 1fr auto; gap: 6px; font-size: 11.5px; align-items: baseline; }
+.a1-panel .a1-plan .mono { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--panel-ink); }
+.a1-panel .a1-plan-label { color: var(--panel-dim); }
+.a1-panel .a1-count { color: var(--brass); font-family: var(--mono); font-size: 11px; }
+.a1-panel .a1-buttons { display: flex; gap: 6px; flex-wrap: wrap; }
+.a1-panel .a1-status { font-size: 12px; color: var(--panel-dim); }
+.a1-panel .a1-strip { display: block; max-width: 100%; overflow-x: auto; }
+.a1-panel .a1-hands { font-size: 11.5px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.a1-panel .a1-line-strip { display: block; cursor: pointer; max-width: 100%; }
+.a1-panel .a1-scope { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 12px; }
+.a1-panel .a1-select { font-size: 12px; }
+.a1-panel .a1-waiting { font-size: 11.5px; }
+.a1-panel .a1-written { font-size: 13px; color: #7ee081; min-height: 1.2em; }
+
+.a1-code { display: flex; flex-direction: column; gap: 14px; max-width: 1100px; }
+.a1-code .a1-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px 22px; }
+.a1-code .a1-div1 { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 3px 6px; font-family: var(--mono); font-size: 12px; }
+.a1-code .a1-div1 span { display: flex; gap: 6px; align-items: center; }
+.a1-code .a1-div1 b { color: var(--brass); font-weight: 500; min-width: 1.8em; text-align: right; }
+.a1-code .a1-page { font-family: var(--mono); font-size: 12.5px; line-height: 1.55; }
+.a1-code .a1-page b { color: var(--brass); font-weight: 500; display: inline-block; min-width: 2.4em; text-align: right; margin-right: 0.6em; }
+.a1-code .a1-page .hit { background: rgba(201, 162, 74, 0.25); }
+.a1-code .a1-signals { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 4px; }
+.a1-code .a1-signals figure { margin: 0; display: flex; flex-direction: column; align-items: center; font-family: var(--mono); font-size: 11px; color: var(--panel-dim); }
+.a1-code .a1-enc { font-family: var(--mono); font-size: 12.5px; line-height: 1.6; }
+.a1-code .a1-enc .w { color: var(--panel-ink); }
+.a1-code .a1-enc .c { color: var(--brass); }
+.a1-code .a1-fog { display: flex; flex-wrap: wrap; gap: 4px; }
+.a1-code .a1-fog .seg.on { background: #dfe2e3; color: #1a1408; }

@@ -1,0 +1,23 @@
+/* B2's own HUD bits. Everything else uses the shared .hud-* classes. */
+.hud-panel.b2-hud { max-width: 340px; gap: 5px; padding: 8px 10px; }
+.hud-panel.b2-hud .hud-readout { font-size: 12px; }
+.b2-row { display: flex; flex-wrap: wrap; gap: 5px; }
+.b2-row .btn { padding: 3px 9px; font-size: 12px; }
+.b2-note { font-size: 11.5px; color: var(--panel-dim); }
+.b2-note:empty { display: none; }
+.b2-note.warn { color: #ffcf8a; }
+.hud-panel.b2-consent { max-width: 320px; }
+.hud-panel.b2-consent p { font-size: 12.5px; }
+.hud-panel.b2-consent .dim { color: var(--panel-dim); font-size: 11.5px; }
+.b2-legend { display: flex; flex-direction: column; gap: 3px; font-size: 12px; max-width: 330px; }
+.b2-legend span.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.b2-legend .dim { color: var(--panel-dim); font-size: 11.5px; }
+.stage-label.b2-place { font-size: 11.5px; font-weight: 600; letter-spacing: 0.03em; background: rgba(20, 18, 15, 0.62); }
+.stage-label.b2-place.minor { font-weight: 500; color: #cfc6b4; }
+.stage-label.b2-tag { font-size: 10.5px; }
+.b2-code { display: flex; flex-direction: column; gap: 14px; max-width: 980px; }
+.b2-code .b2-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 6px 28px; align-items: start; }
+.b2-code .b2-cols .ctl-section { max-width: none; }
+.b2-dir { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 2px 12px; font-size: 12.5px; }
+.b2-dir b { font-family: var(--mono); color: var(--brass-2, #e3c06b); }
+.b2-live { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; line-height: 1.45; }

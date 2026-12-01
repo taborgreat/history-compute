@@ -1,0 +1,6 @@
+/* M4's own HUD bits. Everything else uses the shared .hud-* classes. */
+.hud-panel.m4-hud { max-width: 300px; gap: 4px; padding: 8px 10px; }
+.hud-panel.m4-hud .hud-readout { font-size: 12px; }
+.m4-note { max-width: 280px; font-size: 12px; line-height: 1.35; color: var(--panel-ink); margin-bottom: 2px; }
+.m4-row { display: flex; gap: 4px; margin-top: 2px; }
+.stage-label.m4-mark { font-size: 10px; padding: 0 4px; background: rgba(20, 18, 15, 0.55); }

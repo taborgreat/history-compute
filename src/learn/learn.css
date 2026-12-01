@@ -1,0 +1,150 @@
+/* Learn mode on a Bench: the intro tour, the mission card, the wall.
+   Workshop colours, like the rest of the Bench. The card folds to a pill so it
+   never has to hide the machine. */
+
+/* the host box spans the card's width: only the card itself takes the pointer */
+.stage-overlay > .mission-host { pointer-events: none; }
+.lm { display: flex; flex-direction: column; align-items: flex-end; }
+.lm > * { pointer-events: auto; }
+
+.lm-card {
+  width: 100%;
+  max-height: min(64vh, 560px);
+  overflow: auto;
+  padding: 10px 13px 12px;
+  background: rgba(24, 21, 17, 0.95);
+  border: 1px solid var(--brass);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  color: var(--panel-ink);
+  font-size: 13.5px;
+  line-height: 1.45;
+  animation: lm-in 0.22s ease-out;
+}
+.lm-head { display: flex; align-items: center; gap: 6px; }
+.lm-kicker { flex: 1; min-width: 0; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brass); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lm-icon {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--panel-line);
+  border-radius: 6px;
+  color: var(--panel-dim);
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lm-icon:hover { color: var(--panel-ink); border-color: var(--brass); }
+.lm-bar { height: 3px; margin: 7px 0 10px; overflow: hidden; background: var(--panel-3); border-radius: 2px; }
+.lm-bar-fill { height: 100%; background: var(--brass); border-radius: 2px; }
+.lm-title { margin-bottom: 4px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--panel-dim); }
+.lm-text { margin: 0 0 10px; font-family: var(--serif); font-size: 15.5px; line-height: 1.45; }
+.lm-brief { margin: 0 0 10px; font-family: var(--serif); font-size: 15.5px; line-height: 1.45; }
+.lm-brief code, .lm-text code, .lm-hint code { font-family: var(--mono); font-size: 0.85em; color: var(--brass-2); }
+.lm-hint { margin: 0 0 10px; color: var(--panel-dim); font-size: 12.5px; }
+
+.lm-goals { display: flex; flex-direction: column; gap: 6px; margin: 0 0 10px; padding: 0; list-style: none; }
+.lm-goal { display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; }
+.lm-check {
+  flex: 0 0 16px;
+  height: 16px;
+  margin-top: 1px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--panel-dim);
+  border-radius: 50%;
+  color: #10200f;
+  font-size: 10px;
+  font-weight: 700;
+}
+.lm-goal.done .lm-check { background: var(--mark); border-color: var(--mark); }
+.lm-goal.done .lm-goal-text { color: var(--panel-dim); }
+.lm-done { margin: 0 0 8px; color: var(--mark); font-weight: 600; }
+.lm-count { color: var(--panel-dim); font-size: 12.5px; }
+
+.lm-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.lm-actions .btn { text-decoration: none; }
+.lm-actions .btn[disabled] { opacity: 0.4; cursor: default; }
+.lm-skip { margin-left: auto; padding: 2px 0; background: none; border: 0; color: var(--panel-dim); font-size: 12.5px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.lm-skip:hover { color: var(--panel-ink); }
+.lm-skip + .lm-skip { margin-left: 4px; }
+
+.lm-dots { display: flex; gap: 5px; margin: -2px 0 10px; }
+.lm-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--panel-3); }
+.lm-dot.past { background: var(--panel-dim); }
+.lm-dot.on { background: var(--brass); }
+
+.lm-wall-inline { margin: 0 0 10px; padding: 2px 0 2px 10px; border-left: 3px solid var(--error); }
+.lm-wall-inline b { color: var(--error); font-weight: 600; }
+
+.lm-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px 5px 12px;
+  background: rgba(24, 21, 17, 0.94);
+  border: 1px solid var(--brass);
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  color: var(--panel-ink);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.lm-pill:hover { border-color: var(--brass-2); }
+.lm-pill-kicker { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brass); }
+.lm-pill.complete .lm-pill-state { color: var(--mark); }
+.lm-pill-chev { color: var(--panel-dim); }
+
+/* ---------- the wall ---------- */
+.lm-wall {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(8, 7, 5, 0.74);
+  animation: lm-fade 0.25s ease-out;
+}
+.lm-wall-card {
+  width: min(600px, 100%);
+  max-height: 100%;
+  overflow: auto;
+  padding: 18px 24px 18px;
+  background: var(--panel);
+  border: 1px solid var(--panel-line);
+  border-top: 3px solid var(--error);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  outline: none;
+}
+.lm-wall-kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--error); }
+.lm-wall-text { margin: 8px 0 16px; font-family: var(--serif); font-size: 20px; line-height: 1.45; }
+.lm-wall-next { margin-bottom: 16px; padding-top: 12px; border-top: 1px solid var(--panel-line); }
+.lm-wall-h { margin: 0 0 6px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); }
+.lm-why { margin: 0 0 10px; font-family: var(--serif); font-size: 15.5px; font-style: italic; }
+.lm-next-list { display: flex; flex-direction: column; gap: 9px; margin: 0; padding: 0; list-style: none; }
+.lm-next-item { line-height: 1.4; }
+.lm-next-link { color: var(--brass-2); font-weight: 600; text-decoration: none; }
+.lm-next-link:hover { text-decoration: underline; }
+.lm-next-when, .lm-next-note { color: var(--panel-dim); font-size: 12.5px; }
+.lm-next-what { margin-top: 1px; color: var(--panel-dim); font-size: 13px; }
+.lm-wall-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+
+.lm .sr-only, .lm-wall .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@keyframes lm-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@keyframes lm-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .lm-card, .lm-wall { animation: none; }
+}
+
+@media (max-width: 760px) {
+  .lm-card { max-height: 46vh; }
+  .lm-text, .lm-brief { font-size: 14.5px; }
+  .lm-wall-text { font-size: 17px; }
+  .lm-wall-card { padding: 14px 16px; }
+}

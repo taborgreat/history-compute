@@ -1,0 +1,34 @@
+/* A2's own HUD bits. Everything else uses the shared .hud-* classes. */
+.a2-prompt { display: flex; flex-direction: column; gap: 4px; min-width: 250px; }
+.a2-prompt-next { display: flex; align-items: baseline; gap: 10px; }
+.a2-prompt-char { font-family: var(--mono); font-size: 26px; line-height: 1; color: var(--brass-2, #f0c86a); min-width: 1.2ch; }
+.a2-prompt-code { font-family: var(--mono); font-size: 20px; letter-spacing: 0.12em; color: var(--panel-ink); white-space: pre; }
+.a2-prompt-text { font-family: var(--mono); font-size: 12px; color: var(--panel-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 300px; }
+.a2-prompt-text .sent { color: #7c766b; }
+.a2-prompt-text .now { color: var(--panel-ink); background: rgba(240, 200, 106, 0.18); border-radius: 2px; }
+.a2-hint { font-size: 11.5px; color: var(--panel-dim); }
+.a2-legend { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.a2-legend span.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.stage-label.a2-place { font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; background: rgba(20, 18, 15, 0.6); }
+.stage-label.a2-line-label { font-size: 11px; color: #e9dcc0; }
+.stage-label.a2-tag { font-size: 10.5px; }
+.stage-label.a2-tag-coil { border-color: #ffb347; }
+.stage-label.a2-tag-contact { border-color: #6fd3ff; }
+.stage-label.a2-circuit { font-size: 11px; border-width: 1px; }
+.stage-label.a2-circuit-line { border-color: #ffb347; color: #ffd9a0; }
+.stage-label.a2-circuit-local { border-color: #6fd3ff; color: #bfeaff; }
+.a2-code { display: flex; flex-direction: column; gap: 14px; max-width: 980px; }
+.a2-code .a2-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 6px 28px; align-items: start; }
+.a2-code .a2-cols .ctl-section { max-width: none; }
+.a2-code .a2-check { font-size: 13px; line-height: 1.5; }
+.a2-code .a2-check .ok { color: #7ee081; }
+.a2-code .a2-check .bad { color: #ff8a7a; }
+.a2-table { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 2px 10px; font-family: var(--mono); font-size: 12.5px; }
+.a2-table span b { display: inline-block; width: 1.4ch; color: var(--brass-2, #f0c86a); font-weight: 600; }
+.hud-panel.a2-hud { max-width: 250px; gap: 4px; padding: 8px 10px; }
+.hud-panel.a2-hud .hud-readout { font-size: 12px; }
+.hud-panel.a2-hud .a2-prompt { min-width: 0; }
+.hud-panel.a2-hud .a2-prompt-text { max-width: 228px; }
+.hud-panel.a2-hud .a2-prompt-char { font-size: 22px; }
+.hud-panel.a2-hud .a2-prompt-code { font-size: 17px; }
+.a2-channels { font-family: var(--mono); font-size: 10.5px; line-height: 1.45; white-space: pre; color: var(--panel-ink); }

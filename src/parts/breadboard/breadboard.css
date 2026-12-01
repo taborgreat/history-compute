@@ -1,0 +1,8 @@
+/* The breadboard's tags. Everything else uses the shared .stage-label. */
+.stage-label.board-rail { font-size: 11px; font-weight: 600; }
+.stage-label.board-rail-plus { border-color: #c9a24a; color: #f0d58a; }
+.stage-label.board-rail-minus { border-color: #6c7078; }
+.stage-label.board-switch { font-size: 12px; font-weight: 600; letter-spacing: 0.02em; }
+.stage-label.board-relay { font-size: 10.5px; padding: 1px 5px; opacity: 0.9; }
+.stage-label.board-tag { font-size: 10.5px; }
+.stage-label.board-hover { font-size: 11px; border-color: #ffd36b; color: #fff3cf; background: rgba(28, 24, 16, 0.92); }

@@ -1,0 +1,16 @@
+/* C1's own HUD bits. Everything else uses the shared .hud-* classes. */
+.hud-panel.c1-hud { max-width: 320px; gap: 5px; padding: 8px 10px; }
+.hud-panel.c1-hud .hud-readout { font-size: 12px; }
+.c1-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.c1-row .btn.small { padding: 3px 8px; font-size: 12px; }
+.c1-hint { font-size: 11px; color: var(--panel-dim, #aaa); line-height: 1.35; }
+.c1-code { display: flex; flex-direction: column; gap: 12px; max-width: 1100px; }
+.c1-code .c1-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 8px 28px; align-items: start; }
+.c1-code .ctl-section { max-width: none; }
+.c1-code p { font-size: 13px; line-height: 1.5; margin: 4px 0; }
+.c1-code .c1-scroll { max-height: 340px; overflow: auto; border-radius: 6px; display: inline-block; }
+.c1-code .c1-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.c1-code .c1-tools input[type='text'] { width: 150px; padding: 3px 6px; font-size: 13px; background: rgba(0, 0, 0, 0.3); color: var(--panel-ink, #eee); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 4px; }
+.c1-code .c1-tools input[type='number'] { width: 64px; }
+.c1-code .c1-note { font-size: 12px; color: var(--panel-dim, #aaa); }
+.c1-code .c1-woven { font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.06em; }

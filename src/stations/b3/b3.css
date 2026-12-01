@@ -1,0 +1,33 @@
+/* B3 · the Strowger exchange and the rotary dial */
+.stage-label.b3-place { font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; background: rgba(20, 18, 15, 0.62); }
+.stage-label.b3-tag { font-size: 10.5px; }
+.stage-label.b3-hint { font-size: 10.5px; color: #e9dcc0; background: rgba(20, 18, 15, 0.55); }
+.stage-label.b3-readout { font-family: var(--mono); font-size: 12px; border-color: #7ee081; color: #c9f5cc; background: rgba(12, 20, 14, 0.78); }
+.stage-label.b3-relay { font-size: 10px; font-family: var(--mono); padding: 1px 5px; }
+.stage-label.b3-relay.up { border-color: #7ee081; color: #c9f5cc; }
+
+.hud-panel.b3-hud { max-width: 340px; gap: 5px; padding: 8px 10px; }
+.hud-panel.b3-hud .hud-readout { font-size: 12px; }
+.b3-row { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.b3-row .btn { padding: 3px 9px; font-size: 12px; }
+.b3-status { font-size: 12.5px; color: var(--brass-2, #e2c37a); }
+.b3-hint { font-size: 11px; color: var(--panel-dim); line-height: 1.35; }
+.b3-msg { font-family: var(--mono); font-size: 11.5px; color: var(--panel-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 318px; }
+.b3-msg .next { color: var(--panel-ink); }
+.b3-relays { display: flex; gap: 4px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; }
+.b3-relays span { border: 1px solid var(--panel-line); border-radius: 4px; padding: 0 5px; color: var(--panel-dim); }
+.b3-relays span.up { border-color: #7ee081; color: #c9f5cc; background: rgba(126, 224, 129, 0.12); }
+.b3-digits { font-family: var(--mono); font-size: 12px; }
+.b3-digits .merged { color: #ff8a7a; }
+
+.b3-code { display: flex; flex-direction: column; gap: 14px; max-width: 1080px; }
+.b3-code .b3-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 10px 26px; align-items: start; }
+.b3-code .b3-bank { display: grid; grid-template-columns: auto repeat(10, 30px); gap: 2px; font-family: var(--mono); font-size: 11px; }
+.b3-code .b3-bank span { text-align: center; padding: 2px 0; border-radius: 3px; border: 1px solid var(--panel-line); }
+.b3-code .b3-bank .h { border: 0; color: var(--brass); }
+.b3-code .b3-bank .friend { border-color: #7ee081; color: #c9f5cc; }
+.b3-code .b3-bank .busy { border-color: #ff8a7a; color: #ffb4a8; }
+.b3-code .b3-bank .here { background: rgba(126, 224, 129, 0.28); }
+.b3-code .b3-trains { font-family: var(--mono); font-size: 12px; line-height: 1.6; }
+.b3-code .b3-trains .merged { color: #ff8a7a; }
+.b3-code p { font-size: 13px; line-height: 1.5; margin: 0; }

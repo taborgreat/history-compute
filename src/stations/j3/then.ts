@@ -1,0 +1,30 @@
+/** J3's Then panel: the Altair as it was, every simplification named, and the sources. */
+import type { StationThen } from '../../contracts/station';
+
+export const THEN: StationThen = {
+  notes: [
+    'MITS (Micro Instrumentation and Telemetry Systems) of Albuquerque, New Mexico, a calculator-kit company in trouble, built the Altair 8800 around Intel’s 8080. Ed Roberts designed it with Bill Yates, and it was the cover of Popular Electronics in January 1975: a kit for $397 that you soldered together yourself, with 256 bytes of memory. Thousands were ordered within weeks.',
+    'It had a front panel like a minicomputer’s: sixteen address/data switches, a row of control switches, and red LEDs for the address bus, the data bus and the 8080’s status. You put a program in by the switches, byte by byte, in octal, or toggled in a short loader that read a longer program from paper tape. With more memory, a serial board (the 88-SIO) and a Teletype, it ran BASIC.',
+    'Bill Gates and Paul Allen, with Monte Davidoff, wrote Altair BASIC for it in early 1975 without having an Altair; Allen first ran it at MITS that March, from a paper tape he had read in through a bootstrap loader toggled in on the switches. It was Microsoft’s first product. The plug-in cards’ 100-pin bus became the S-100 bus that dozens of companies built for.',
+    'The bench’s Altair: an 8080 at 2 MHz, a 4K memory board (the kit’s 256 bytes can be chosen in the Code lens), the 88-SIO at ports 0 and 1, and a Teletype Model 33 ASR. Its tape carries BENCH BASIC, a tiny integer BASIC written for this bench.',
+  ],
+  simplifications: [
+    'The front panel works as the Operator’s Manual describes, but by setting the 8080’s registers directly: on the machine EXAMINE fed the 8080 a JMP to the switches’ address on the data bus, and EXAMINE NEXT and DEPOSIT NEXT a NOP to step the address on. SINGLE STEP runs one whole instruction; on the Altair each press let the 8080 through one machine cycle (an instruction takes one to five).',
+    'The lights: each LED glows at the share of the frame its bus line was high, computed from every machine cycle the 8080 ran (an LED follows its line within microseconds; the eye averages). DAD’s two bus-idle cycles show the last address and no read or write (assumed). WO is the 8080’s WO̅ status bit, active low, so it is lit for reads, as builders still see. HLDA and INT stay dark: nothing on the bench asks for the bus or interrupts. PROTECT and UNPROTECT work on the 1K block addressed.',
+    'Memory is 4K unless you choose the kit’s 256 bytes; reads where no memory answers give FFH, as the Altair’s bus floated high. Turning the power off clears the memory to zeros (real static RAM came up holding random bytes). CLR clears the 88-SIO’s received character; the AUX switches have nothing behind them.',
+    'The 88-SIO: only its two status bits that programs use are modelled (bit 0, a character has come in; bit 7, ready to send; both active low); its error bits read 0, its interrupt-enable bits are kept but not wired. Its UART holds one character waiting behind the one being sent.',
+    'Every program here is the bench’s own: the light show (a light running back and forth across A8–A15, not the game “Kill the Bit”), HELLO, and the bootstrap loader, which works in the manner of MITS’s (toggled in at 0, reading the tape through the 88-SIO) but is its own design: it skips the blank leader and loads whole pages from 0100H, then jumps there.',
+    'BENCH BASIC is the bench’s own tiny integer BASIC (1,383 bytes, six pages of tape: PRINT, LET, IF … THEN, GOTO, END, RUN, LIST, NEW, numbered lines, + − * / and parentheses, variables A–Z). It is not Altair BASIC, which is Microsoft’s copyrighted program and is not reproduced. Its tape, 1,536 rows and a leader, takes about two and a half minutes at ten rows a second; Altair 4K BASIC filled most of a 4K machine, and its tape (some 4,000 characters with its checksum loader, an estimate from its size) took about seven minutes to read, longer when a misread meant starting again.',
+    'The person’s pace is assumed, as at F1: a switch in 0.35 s, a control switch in 0.6 s, the next byte read off the listing in 1.5 s, a tape threaded in 20 s, typing about three characters a second. The message is typed inside PRINT "…" in capitals (the Model 33 has no lower case), a double quote as an apostrophe (it would end BASIC’s string), at most 56 characters a line.',
+    'The Altair and the Teletype are at full size; the case’s colours and the panel’s artwork are approximate; the person is a figurine beside them.',
+  ],
+  sources: [
+    'MITS, Altair 8800 Operator’s Manual (1975): the front panel’s switches (STOP/RUN, SINGLE STEP, EXAMINE/EXAMINE NEXT, DEPOSIT/DEPOSIT NEXT, RESET/CLR, PROTECT/UNPROTECT, AUX) and indicators (INTE PROT MEMR INP M1 OUT HLTA STACK WO INT, WAIT HLDA, A15–A0, D7–D0), the sense switches read by IN 377 (0FFH), loading programs.',
+    'MITS, Altair 8800 Theory of Operation (1975): the front panel works only while stopped; the single-step flip-flop lets the processor through one machine cycle.',
+    'H. E. Roberts and W. Yates, “Altair 8800: the most powerful minicomputer project ever presented: can be built for under $400”, Popular Electronics, January 1975.',
+    'Computer History Museum catalogue, MITS Altair 8800 (1975): the January 1975 Popular Electronics cover, primary memory 256 bytes, price $397.',
+    'Intel, 8080 Microcomputer Systems User’s Manual (September 1975): the status word sent at the start of each machine cycle, 2 MHz, IN and OUT addressing (the port number on both halves of the address bus).',
+    'M. Eberhard, 88-SIO replacement board notes (deramp.com Altair archive), and the Altair Clone builders’ forum (altairclone.com): the 88-SIO’s ports 0 and 1 and active-low status bits 0 and 7; a stopped Altair shows WAIT, MEMR, M1 and WO lit.',
+    'P. Allen, Idea Man (2011): Altair BASIC written in early 1975 and first run at MITS from paper tape through a toggled-in bootstrap loader.',
+  ],
+};

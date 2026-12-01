@@ -1,0 +1,27 @@
+/* H3's Code lens and HUD. */
+.h3-code { display: flex; flex-direction: column; gap: 12px; }
+.h3-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .h3-cols { grid-template-columns: 1fr; } }
+.h3-table { border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.h3-table th, .h3-table td { padding: 2px 8px; border-bottom: 1px solid var(--panel-line, #2f2b26); text-align: left; vertical-align: top; }
+.h3-table td:first-child { color: var(--panel-dim, #8d877c); white-space: nowrap; }
+.h3-note { font-size: 12px; color: var(--panel-dim, #8d877c); margin: 4px 0; max-width: 64ch; }
+.h3-frame { display: flex; gap: 2px; margin: 6px 0 10px; }
+.h3-field { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 2px; border-radius: 3px; background: #2b2722; border: 1px solid #4a453d; font-size: 11px; min-width: 0; text-align: center; }
+.h3-field.data { background: #233041; border-color: #3d5a78; }
+.h3-field small { color: var(--panel-dim, #8d877c); font-size: 10px; }
+.h3-busy { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.h3-busy .btn.on { border-color: #c9a2ff; color: #e3d2ff; }
+
+/* HUD */
+.h3-graph { display: block; }
+.h3-hint { font-size: 11px; color: var(--panel-dim, #8d877c); max-width: 320px; margin-top: 4px; }
+.h3-tag { font-size: 10px; padding: 1px 4px; border-radius: 3px; background: rgba(20, 18, 15, 0.78); color: #e8e2d6; white-space: nowrap; }
+.h3-state { font: 10px ui-monospace, Consolas, monospace; padding: 1px 4px; border-radius: 3px; background: rgba(20, 18, 15, 0.85); color: #e8e2d6; white-space: pre; }
+.h3-state.transmit { color: #7ee081; }
+.h3-state.jam { color: #ff8f8f; }
+.h3-state.backoff { color: #ffb347; }
+.h3-state.waiting { color: #6fd3ff; }
+.h3-recv { font: 12px ui-monospace, Consolas, monospace; max-width: 320px; white-space: pre-wrap; word-break: break-word; }
+.h3-row { display: flex; gap: 4px; margin-top: 4px; }
+.h3-row .btn { flex: 1; }

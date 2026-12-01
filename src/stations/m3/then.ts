@@ -1,0 +1,35 @@
+/** M3's Then panel: ink, the alphabet, paper and the copied book; every simplification; the sources. */
+import type { StationThen } from '../../contracts/station';
+
+export const THEN: StationThen = {
+  notes: [
+    '**Ink on papyrus.** Egyptian scribes wrote with a rush cut or chewed into a brush, on sheets made from the pith of the papyrus reed, from about 3000 BCE; black ink was soot, red was ochre. Papyrus sheets were glued into rolls (Pliny says never more than twenty sheets to a roll), and the text ran in columns. Greek and Roman scribes later wrote on it with a split reed pen, the kalamos.',
+    '**The alphabet.** About 1050 BCE the Phoenicians wrote their language with 22 signs, one for each consonant, and no vowels: a reader filled the vowels in. The Greeks took the letters over, about 800 BCE, and turned the signs for sounds they did not use into vowels (aleph became alpha, he epsilon, yod iota, ayin omicron), so every sound was written. The Latin alphabet came from a Greek one by way of the Etruscans. This bench writes its letters: one sign per sound, vowels and all, a couple of dozen signs where cuneiform needed hundreds.',
+    '**Paper** was made in China from plant fibre: tradition credits Cai Lun, who presented it to the emperor in 105 CE (older fragments have been found). Its making spread west through Samarkand and Baghdad to Spain and Italy by the twelfth and thirteenth centuries. Monasteries went on writing on parchment, skins scraped thin, which could be scraped clean of a slip.',
+    '**The copied book.** Libraries like Alexandria’s held scrolls, every one copied by hand. In the monasteries of the Middle Ages, monks copied books in the scriptorium, letter by letter, from the late 700s in the clear Carolingian minuscule, with spaces between the words that Irish scribes had brought in; a corrector checked each copy against its exemplar. Colophons complain of the work: "three fingers write, but the whole body labours".',
+    '**Slips** are of a few kinds, which textual critics learned to spot: a letter taken for one that looks like it; a word written twice (dittography); a word left out; and the eye jumping from one line ending to another that ends alike, leaving out what lay between (homoeoteleuton, saut du même au même). Each copy made from a copy keeps the old slips and adds its own: that is how texts drift.',
+  ],
+  simplifications: [
+    'The pace: 750 letters an hour, from the calligrapher Donald Jackson’s estimate of about 25 lines an hour for a twelfth-century scribe (Gullick 1995) and an assumed 30 letters a line. It is used for both versions: no measured pace for ancient papyrus copyists was found. Every letter, space and point takes the same time; on the papyrus, where the words run together, a space takes none. Dipping the pen is part of the pace.',
+    'The slips: v1 makes 1 slip in every 100 words, the lowest rate James Royse found among the early New Testament papyri (they range from 1.0 to 7.9 per 100 words); v2 makes 2.22 in every 1,000 words, the most careful copyist in Alan Farnes’s study of manuscripts whose exemplars survive. Their kinds follow Royse’s pooled counts of singular readings: 43% omissions, 13% additions, the rest taken here as misread letters. An omission at the start of a line that ends like the line before skips that whole line; elsewhere it drops a word. The Code lens changes the rate.',
+    'Misread letters are drawn from the look-alikes of each script (in capitals E and F, C, G and O, P and R, I, L and T; in Carolingian minuscule c and t, u and n, a and u, f and long s, i and l). Real misreadings also came from abbreviations and from hearing a text read aloud; neither is modelled.',
+    'The corrector compares every letter at 2,250 letters an hour and finds every slip; real correctors missed some. Putting a slip right takes half a minute (scraping a letter and writing it again, dots under a doubled word), and a left-out passage is written in the margin at the writing pace, with "hd" at the gap and "hs" beside it. These times are assumed.',
+    'The text is written in each script’s own alphabet: in v1 Roman book capitals with no J, U or W (I, V and VV stand for them), no punctuation and the words run together, as Latin books were from about the second century (earlier ones put a point between words); in v2 Carolingian minuscule with spaces, a point and a question mark, no j or w (i, uu) and one letter for u and v. Numbers are Roman numerals. The reader at the far end finds the word breaks in a continuous text.',
+    'The library: three copyists add volumes of 200 leaves (an assumed size) at the rates Erik Overgaauw found in fifteenth-century colophons, 2.36 leaves a day for professional scribes (used for v1) and 0.84 for monks among their other duties (v2). The shelf starts with a few volumes already on it.',
+    'The courier walks 30 km a day (core/carry.ts). Rome to Ostia is about 25 km by the Via Ostiensis; Reichenau to St. Gall about 40 km as the crow flies (the way round the lake was longer, and the lake could be crossed by boat).',
+    'The page and the roll are at real size; the people are figurines at the scale of the bench, working at small desks of their own while the real-size page shows what they write.',
+  ],
+  sources: [
+    'M. Gullick, "How fast did scribes write? Evidence from Romanesque manuscripts", in L. L. Brownrigg (ed.), *Making the Medieval Book: Techniques of Production* (Los Altos Hills, 1995), pp. 39–58: Donald Jackson’s estimate of 25 lines an hour (p. 50).',
+    'E. Overgaauw, "Fast or slow, professional or monastic. The writing speed of some late-medieval scribes", *Scriptorium* 49 (1995): 211–227: leaves a day from colophons and contracts.',
+    'C. Bozzolo and E. Ornato, *Pour une histoire du livre manuscrit au Moyen Âge* (Paris, 1980): 2.85 leaves a day on average from dated colophons.',
+    'J. R. Royse, *Scribal Habits in Early Greek New Testament Papyri* (Leiden, 2008): error rates of 1.0–7.9 per hundred words, and the shares of omissions (43.1%) and additions (13.0%) among singular readings.',
+    'A. T. Farnes, *Simply Come Copying: Direct Copies as Test Cases in the Quest for Scribal Habits* (Tübingen, 2019): 2.22 variants per thousand words for the most careful copyist studied.',
+    'L. D. Reynolds and N. G. Wilson, *Scribes and Scholars: A Guide to the Transmission of Greek and Latin Literature* (4th ed., Oxford, 2013), ch. 6: the kinds of copying error, and confusions of letters in majuscule and minuscule.',
+    'P. Saenger, *Space Between Words: The Origins of Silent Reading* (Stanford, 1997): scriptio continua and the spread of word separation.',
+    'B. Bischoff, *Latin Palaeography: Antiquity and the Middle Ages* (Cambridge, 1990): Roman book hands and Carolingian minuscule.',
+    'Pliny the Elder, *Natural History* 13.68–83: papyrus and its rolls of up to twenty sheets.',
+    'Fan Ye, *Hou Hanshu* (Book of the Later Han), biography of Cai Lun: paper presented in 105 CE.',
+    'The Rule of Saint Benedict, Prologue 1–4 (Latin text as in modern editions, e.g. T. Fry (ed.), *RB 1980*).',
+  ],
+};

@@ -1,0 +1,23 @@
+/* H4's Code lens and HUD. */
+.h4-code { display: flex; flex-direction: column; gap: 12px; }
+.h4-cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px 16px; }
+.h4-code > .h4-cols:first-child { grid-template-columns: 1fr 1fr; }
+@media (max-width: 900px) { .h4-cols, .h4-code > .h4-cols:first-child { grid-template-columns: 1fr; } }
+.h4-table { border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.h4-table th, .h4-table td { padding: 2px 8px; border-bottom: 1px solid var(--panel-line, #2f2b26); text-align: left; vertical-align: top; }
+.h4-table td:first-child { color: var(--panel-dim, #8d877c); white-space: nowrap; }
+.h4-hex { font-size: 11px; line-height: 1.35; white-space: pre-wrap; margin: 4px 0; color: #cfe8ff; }
+.h4-dim { font-size: 11px; color: var(--panel-dim, #8d877c); margin-bottom: 6px; }
+.h4-row { display: flex; gap: 6px; margin: 6px 0; flex-wrap: wrap; }
+
+/* HUD */
+.h4-panel { max-width: 300px; }
+.h4-hint { font-size: 11px; color: var(--panel-dim, #8d877c); max-width: 280px; margin-top: 4px; }
+.h4-hud-row { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
+.h4-hud-row .btn { flex: 1 1 auto; }
+.h4-tag { font-size: 10px; padding: 1px 5px; border-radius: 3px; background: rgba(20, 18, 15, 0.82); color: #e8e2d6; white-space: nowrap; }
+.h4-machine { font-size: 11px; padding: 2px 6px; border-radius: 3px; background: rgba(20, 18, 15, 0.86); color: #e8e2d6; white-space: pre; line-height: 1.3; text-align: center; }
+.h4-stack { font: 10px ui-monospace, Consolas, monospace; padding: 2px 5px; border-radius: 3px; background: rgba(28, 36, 46, 0.9); color: #cfe8ff; white-space: pre; line-height: 1.35; }
+.h4-knob { font-size: 11px; padding: 2px 6px; border-radius: 3px; background: rgba(60, 20, 20, 0.88); color: #ffd0c8; white-space: nowrap; cursor: pointer; }
+.h4-lost { font: bold 11px ui-monospace, Consolas, monospace; color: #ff8f8f; background: rgba(40, 10, 10, 0.85); padding: 1px 5px; border-radius: 3px; }
+.h4-flag { font-size: 11px; padding: 2px 6px; border-radius: 3px; background: rgba(240, 232, 210, 0.94); color: #1d1b18; white-space: pre; text-align: center; }

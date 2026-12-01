@@ -1,0 +1,6 @@
+/* Labels for the telephone's part views (shared by every Bench that shows a telephone). */
+.stage-label.tel-title { font-size: 11.5px; font-weight: 600; letter-spacing: 0.02em; }
+.stage-label.tel-reading { font-family: var(--mono); font-size: 11px; color: #ffd9a0; border-color: rgba(255, 179, 71, 0.5); }
+.stage-label.tel-tag { font-size: 10.5px; }
+.stage-label.tel-plate { font-size: 10px; background: rgba(60, 44, 24, 0.85); border-color: #8a6a2c; color: #f0dcb0; }
+.stage-label.tel-hidden { display: none !important; }

@@ -1,0 +1,7 @@
+/* M5's own HUD bits. Everything else uses the shared .hud-* classes. */
+.hud-panel.m5-hud { max-width: 300px; gap: 4px; padding: 8px 10px; }
+.hud-panel.m5-hud .hud-readout { font-size: 12px; }
+.m5-note { max-width: 280px; font-size: 12px; line-height: 1.35; color: var(--panel-ink); margin-bottom: 2px; }
+.m5-code { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 6px 28px; align-items: start; }
+.m5-code .ctl-section { max-width: none; }
+.m5-grow p { font-size: 12px; margin: 6px 0 0; }

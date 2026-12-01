@@ -1,0 +1,16 @@
+.j3-tag { font-size: 11px; padding: 2px 6px; border-radius: 4px; background: rgba(20, 18, 15, 0.72); color: #f2ead8; white-space: nowrap; }
+.j3-tag.dim { opacity: 0.85; font-size: 10px; }
+.j3-hud { min-width: 270px; }
+.j3-tip { font-size: 11px; opacity: 0.8; margin-top: 6px; max-width: 300px; }
+.j3-code { display: flex; flex-direction: column; gap: 10px; }
+.j3-cols { display: grid; grid-template-columns: minmax(360px, 1.2fr) minmax(300px, 1fr); gap: 14px; align-items: start; }
+.j3-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+.j3-note { font-size: 12px; opacity: 0.85; margin: 4px 0; max-width: 72ch; }
+.j3-table { border-collapse: collapse; font-size: 12px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.j3-table th, .j3-table td { padding: 2px 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); text-align: left; vertical-align: top; white-space: pre; }
+.j3-table th { opacity: 0.7; font-weight: 500; }
+.j3-table td.cmt { font-family: inherit; opacity: 0.8; white-space: normal; }
+.j3-table tr.pc td { background: rgba(255, 90, 60, 0.22); }
+.j3-regs { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 4px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; }
+.j3-regs div { background: rgba(255, 255, 255, 0.05); border-radius: 4px; padding: 3px 5px; }
+.j3-regs b { display: block; font-weight: 500; opacity: 0.65; font-size: 10px; }

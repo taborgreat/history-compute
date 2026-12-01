@@ -1,0 +1,32 @@
+/* F3's own bits. Everything else uses the shared .hud-* and .ctl-* classes. */
+.stage-label.f3-tag { font-size: 10.5px; background: rgba(20, 18, 15, 0.62); }
+.stage-label.f3-tag.dim { color: #cfc6b4; font-size: 10px; }
+.stage-label.f3-tag.phase { font-size: 11px; color: #ffd9a0; border-color: #ffb347; }
+.hud-panel.f3-hud { max-width: 330px; gap: 3px; padding: 8px 10px; }
+.hud-panel.f3-hud .hud-readout { font-size: 12px; }
+.hud-panel.f3-hud .hud-value { white-space: normal; text-align: right; font-family: var(--sans, system-ui); }
+.hud-panel.f3-hud .f3-status { font-size: 12.5px; line-height: 1.4; color: var(--panel-ink); margin: 2px 0 4px; max-width: 300px; }
+.hud-panel.f3-hud .f3-btns { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 2px; }
+.hud-panel.f3-hud .f3-sub { margin-top: 6px; }
+.hud-panel.f3-kp { max-width: 420px; }
+.f3-kp-line { background: #efe4c4; color: #1d1a16; font-size: 11px; padding: 3px 6px; border-radius: 3px; white-space: pre; overflow: hidden; max-width: 400px; }
+.f3-kp-num { width: 64px; margin-right: 6px; }
+
+.f3-code { display: flex; flex-direction: column; gap: 14px; max-width: 1240px; }
+.f3-code .f3-cols { display: grid; grid-template-columns: minmax(520px, 1.15fr) minmax(360px, 1fr); gap: 10px 24px; align-items: start; }
+.f3-code .f3-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.f3-code .f3-note { font-size: 12.5px; color: var(--panel-dim); line-height: 1.5; max-width: 700px; }
+.f3-code .f3-deck { font-family: var(--mono); font-size: 12px; border-collapse: collapse; }
+.f3-code .f3-deck td { padding: 0 6px; white-space: pre; }
+.f3-code .f3-deck td.n { color: var(--panel-dim); text-align: right; }
+.f3-code .f3-deck tr.sel td { background: rgba(255, 179, 71, 0.16); }
+.f3-code .f3-deck tr.err td { background: rgba(255, 90, 90, 0.16); }
+.f3-code .f3-deck tr { cursor: pointer; }
+.f3-code .f3-scroll { max-height: 320px; overflow: auto; border: 1px solid var(--panel-line); border-radius: 4px; }
+.f3-listing { border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+.f3-listing th { text-align: left; font-weight: 500; color: var(--panel-dim); padding: 2px 8px; border-bottom: 1px solid var(--panel-line); font-family: var(--sans, system-ui); font-size: 11px; }
+.f3-listing td { padding: 1px 8px; white-space: nowrap; }
+.f3-listing td.cmt { color: var(--panel-dim); font-family: var(--sans, system-ui); white-space: normal; min-width: 160px; }
+.f3-listing tr.pc td { background: rgba(255, 179, 71, 0.16); }
+.f3-listing tr.pc td:first-child { box-shadow: inset 3px 0 0 #ffb347; }
+.f3-print { font-family: var(--mono); font-size: 12px; white-space: pre; background: #f2f1ea; color: #1d1a16; padding: 8px 10px; border-radius: 4px; max-height: 340px; overflow: auto; background-image: repeating-linear-gradient(#f2f1ea 0 3.6em, #dfeedd 3.6em 7.2em); line-height: 1.2em; }

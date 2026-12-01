@@ -1,0 +1,20 @@
+/* C2's own HUD and Code lens bits. Everything else uses the shared .hud-* and .ctl-* classes. */
+.hud-panel.c2-hud { max-width: 340px; gap: 5px; padding: 8px 10px; }
+.hud-panel.c2-hud .hud-readout { font-size: 12px; }
+.c2-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.c2-row .btn.small { padding: 3px 8px; font-size: 12px; }
+.c2-select { font-size: 12px; padding: 2px 4px; background: rgba(0, 0, 0, 0.35); color: var(--panel-ink, #eee); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 4px; }
+.c2-hint { font-size: 11px; color: var(--panel-dim, #aaa); line-height: 1.35; }
+.c2-code { display: flex; flex-direction: column; gap: 12px; max-width: 1180px; }
+.c2-code .c2-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 8px 28px; align-items: start; }
+.c2-code .ctl-section { max-width: none; }
+.c2-code p { font-size: 13px; line-height: 1.5; margin: 4px 0; }
+.c2-code .c2-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.c2-code .c2-note { font-size: 12px; color: var(--panel-dim, #aaa); }
+.c2-code table.c2-table { border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+.c2-code table.c2-table td, .c2-code table.c2-table th { padding: 2px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); text-align: right; }
+.c2-code table.c2-table th { color: var(--panel-dim, #aaa); font-weight: 500; }
+.c2-code .c2-store { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 2px 12px; font-family: var(--mono); font-size: 12px; }
+.c2-code .c2-store b { color: var(--brass-2, #f0c86a); font-weight: 600; display: inline-block; min-width: 3.2ch; }
+.c2-code .c2-result { font-family: var(--mono); font-size: 13px; }
+.c2-code .code-editor textarea { font-size: 12px; }

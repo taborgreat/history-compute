@@ -1,0 +1,77 @@
+/* People on the bench: name tags, speech bubbles, journey readouts (src/parts/people). */
+
+.stage-label.person-name {
+  font-size: 10.5px;
+  padding: 1px 6px;
+  background: rgba(21, 19, 15, 0.62);
+  border-color: rgba(201, 162, 74, 0.32);
+  opacity: 0.92;
+}
+
+/* The bubble's anchor is a zero-size point just above the head; the bubble grows upward from it. */
+.stage-label.person-say-anchor {
+  background: none;
+  border: 0;
+  padding: 0;
+  width: 0;
+  height: 0;
+  overflow: visible;
+}
+.person-say {
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 220px;
+  white-space: normal;
+  text-align: center;
+  background: var(--panel-ink);
+  color: var(--bench-bg);
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.3;
+  padding: 5px 10px 6px;
+  border-radius: 10px;
+  border: 1px solid var(--brass);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+  animation: person-say-in 0.18s ease-out;
+  transition: opacity 0.25s;
+}
+.person-say.over-tag {
+  bottom: 18px;
+}
+.person-say::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  margin-left: -6px;
+  border-width: 6px 6px 0;
+  border-style: solid;
+  border-color: var(--panel-ink) transparent transparent;
+}
+.person-say.leaving {
+  opacity: 0;
+}
+@keyframes person-say-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(5px) scale(0.94);
+  }
+}
+
+.stage-label.journey-readout {
+  font-family: var(--mono);
+  font-size: 11px;
+  padding: 2px 8px;
+  color: var(--panel-ink);
+  background: rgba(21, 19, 15, 0.82);
+  border-color: rgba(201, 162, 74, 0.45);
+}
+.journey-readout.resting {
+  color: var(--signal);
+}
+.journey-readout.arrived {
+  color: var(--mark);
+}

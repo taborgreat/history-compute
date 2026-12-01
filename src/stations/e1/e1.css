@@ -1,0 +1,24 @@
+/* E1's own bits. Everything else uses the shared .hud-* and .ctl-* classes. */
+.stage-label.e1-tag { font-size: 10.5px; background: rgba(20, 18, 15, 0.62); }
+.stage-label.e1-tag.dim { color: #cfc6b4; font-size: 10px; }
+.stage-label.e1-tag.small { font-size: 9.5px; padding: 1px 4px; }
+.stage-label.e1-tag.phase { font-size: 11.5px; color: #ffd9a0; border-color: #ffb347; max-width: 340px; white-space: normal; }
+.hud-panel.e1-hud { max-width: 300px; gap: 3px; padding: 8px 10px; }
+.hud-panel.e1-hud .hud-readout { font-size: 12px; }
+.hud-panel.e1-hud .hud-readout .hud-value, .hud-panel.e1-hud .hud-readout span:last-child { font-family: var(--mono); }
+
+.e1-code { display: flex; flex-direction: column; gap: 14px; max-width: 1180px; }
+.e1-code .e1-cols { display: grid; grid-template-columns: minmax(380px, auto) 1fr; gap: 10px 26px; align-items: start; }
+.e1-code .e1-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.e1-code .e1-note { font-size: 12.5px; color: var(--panel-dim); line-height: 1.5; max-width: 640px; }
+.e1-code .e1-switches { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: 12px; }
+.e1-code .e1-switches .seg-group { margin-right: 4px; }
+.e1-listing { border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+.e1-listing th { text-align: left; font-weight: 500; color: var(--panel-dim); padding: 2px 8px; border-bottom: 1px solid var(--panel-line); font-family: var(--sans, system-ui); font-size: 11px; }
+.e1-listing td { padding: 1px 8px; white-space: nowrap; }
+.e1-listing td.bits { letter-spacing: 0.05em; color: #9dffb8; }
+.e1-listing td.cmt { color: var(--panel-dim); font-family: var(--sans, system-ui); white-space: normal; min-width: 180px; }
+.e1-listing tr.pc td { background: rgba(255, 179, 71, 0.16); }
+.e1-listing tr.pc td:first-child { box-shadow: inset 3px 0 0 #ffb347; }
+.e1-listing tr.act td { background: rgba(157, 255, 184, 0.10); }
+.e1-out { font-family: var(--mono); font-size: 12.5px; white-space: pre; background: #f2ecdc; color: #1d1a16; padding: 8px 10px; border-radius: 4px; max-height: 260px; overflow: auto; }

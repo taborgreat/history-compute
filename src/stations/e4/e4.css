@@ -1,0 +1,17 @@
+/* E4's own bits. Everything else uses the shared .hud-* and .ctl-* classes. */
+.stage-label.e4-tag { font-size: 10.5px; background: rgba(20, 18, 15, 0.62); color: #e0d6c2; }
+.stage-label.e4-title { font-size: 11.5px; font-weight: 600; background: rgba(20, 18, 15, 0.72); color: #f1e6cf; }
+.hud-panel.e4-hud { max-width: 330px; gap: 3px; padding: 8px 10px; }
+.hud-panel.e4-hud .hud-readout { font-size: 12px; }
+.e4-code { display: flex; flex-direction: column; gap: 14px; max-width: 1300px; }
+.e4-code .e4-cols { display: grid; grid-template-columns: minmax(420px, 1fr) minmax(420px, 1.2fr); gap: 10px 26px; align-items: start; }
+.e4-code .e4-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 4px 0; }
+.e4-code .e4-note { font-size: 12.5px; color: var(--panel-dim); line-height: 1.5; max-width: 720px; }
+.e4-code .dim { color: var(--panel-dim); font-size: 12px; }
+.e4-pre { font-size: 12px; line-height: 1.45; margin: 4px 0; white-space: pre-wrap; }
+.e4-table { border-collapse: collapse; font-size: 12px; }
+.e4-table th { text-align: left; font-weight: 500; color: var(--panel-dim); padding: 2px 6px; border-bottom: 1px solid var(--panel-line); }
+.e4-table td { padding: 3px 6px; vertical-align: top; border-bottom: 1px solid var(--panel-line); }
+.e4-table td.dim { color: var(--panel-dim); font-size: 11px; }
+.e4-table tr.tape td:nth-child(2) { color: #e3c06b; }
+.e4-table tr.disk td:nth-child(2) { color: #6fd3ff; }

@@ -1,0 +1,4 @@
+/* M6's own HUD bits. Everything else uses the shared .hud-* classes. */
+.hud-panel.m6-hud { max-width: 300px; gap: 4px; padding: 8px 10px; }
+.hud-panel.m6-hud .hud-readout { font-size: 12px; }
+.m6-copy { max-width: 280px; font-family: var(--serif); font-size: 12px; line-height: 1.35; color: var(--panel-ink); margin-bottom: 2px; }

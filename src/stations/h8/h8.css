@@ -1,0 +1,23 @@
+/* H8's HUD and labels. */
+.h8-panel { max-width: 290px; }
+.h8-hint { font-size: 11px; color: var(--panel-dim, #8d877c); max-width: 290px; margin-top: 4px; }
+.h8-hud-row { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
+.h8-hud-row .btn { flex: 1 1 auto; }
+.h8-machine { font: 10px ui-monospace, Consolas, monospace; padding: 2px 5px; border-radius: 3px; background: rgba(20, 18, 15, 0.84); color: #e8e2d6; white-space: pre; line-height: 1.3; text-align: center; }
+.h8-arc { font: 10px ui-monospace, Consolas, monospace; padding: 1px 5px; border-radius: 3px; background: rgba(60, 45, 10, 0.82); color: #ffe39a; white-space: nowrap; }
+.h8-sign { font: bold 13px ui-sans-serif, system-ui, sans-serif; padding: 2px 8px; border-radius: 3px; background: rgba(240, 232, 210, 0.92); color: #1d1b18; white-space: nowrap; }
+
+/* the Code lens */
+.h8-code { display: flex; flex-direction: column; gap: 12px; }
+.h8-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
+@media (max-width: 900px) { .h8-cols { grid-template-columns: 1fr; } }
+.h8-file { font: 11.5px/1.4 ui-monospace, Consolas, monospace; white-space: pre; overflow-x: auto; background: rgba(0, 0, 0, 0.25); border: 1px solid var(--panel-line, #2f2b26); border-radius: 4px; padding: 6px 8px; margin: 4px 0 8px; color: #e8e2d6; }
+.h8-file .hl { background: rgba(240, 200, 60, 0.28); }
+.h8-table { border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.h8-table th, .h8-table td { padding: 2px 8px; border-bottom: 1px solid var(--panel-line, #2f2b26); text-align: left; vertical-align: top; }
+.h8-table td.mono, .h8-table th.mono { font-family: ui-monospace, Consolas, monospace; }
+.h8-dim { font-size: 11px; color: var(--panel-dim, #8d877c); margin-bottom: 6px; }
+.h8-row { display: flex; gap: 6px; margin: 6px 0; flex-wrap: wrap; align-items: center; }
+.h8-row input { font: 12px ui-monospace, Consolas, monospace; padding: 3px 6px; min-width: 180px; }
+.h8-hex { font: 11px/1.35 ui-monospace, Consolas, monospace; white-space: pre-wrap; margin: 4px 0; color: #cfe8ff; }
+.h8-zone { font: 9.5px/1.3 ui-monospace, Consolas, monospace; padding: 2px 5px; border-radius: 3px; background: rgba(28, 36, 46, 0.92); color: #cfe8ff; white-space: pre; text-align: left; }

@@ -1,0 +1,16 @@
+/* M8's own HUD bits. Everything else uses the shared .hud-* classes. */
+.hud-panel.m8-hud { max-width: 300px; gap: 5px; padding: 8px 10px; }
+.hud-panel.m8-hud .hud-readout { font-size: 12px; }
+.m8-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.m8-row .btn.small { padding: 3px 8px; font-size: 12px; }
+.m8-input { width: 84px; padding: 3px 6px; font-size: 12px; background: rgba(0, 0, 0, 0.35); color: var(--panel-ink, #eee); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 4px; }
+.m8-times { color: var(--panel-dim, #aaa); font-size: 13px; }
+.m8-hint { font-size: 11px; color: var(--panel-dim, #aaa); line-height: 1.35; }
+.stage-label.m8-tag { font-size: 10.5px; }
+.m8-code { display: flex; flex-direction: column; gap: 14px; max-width: 980px; }
+.m8-code .m8-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 6px 28px; align-items: start; }
+.m8-code .m8-cols .ctl-section { max-width: none; }
+.m8-code p { font-size: 13px; line-height: 1.5; margin: 4px 0; }
+.m8-table { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 2px 12px; font-family: var(--mono); font-size: 12.5px; }
+.m8-table span b { display: inline-block; min-width: 2.2ch; color: var(--brass-2, #f0c86a); font-weight: 600; }
+.m8-wheels { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; }

@@ -1,0 +1,3 @@
+/* The modem part's labels. */
+.modem-face { font: 600 8px system-ui, sans-serif; letter-spacing: 0.06em; color: #2d2a25; background: transparent; white-space: pre; pointer-events: none; }
+.modem-inside { font: 10px ui-monospace, Consolas, monospace; padding: 1px 4px; border-radius: 3px; background: rgba(20, 30, 24, 0.88); color: #cfe8d8; white-space: pre; text-align: center; }

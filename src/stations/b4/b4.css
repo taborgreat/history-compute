@@ -1,0 +1,34 @@
+/* B4 · the crossbar switch */
+.stage-label.b4-place { font-size: 12.5px; font-weight: 600; letter-spacing: 0.04em; background: rgba(20, 18, 15, 0.62); }
+.stage-label.b4-tag { font-size: 10.5px; }
+.stage-label.b4-col { font-size: 10px; font-family: var(--mono); padding: 1px 4px; }
+.stage-label.b4-col-mark { color: #c9f5cc; border-width: 2px; }
+.stage-label.b4-row { font-size: 9.5px; font-family: var(--mono); padding: 0 4px; }
+.stage-label.b4-phone { font-size: 10px; padding: 1px 5px; }
+.stage-label.b4-phone.busy { border-color: #ffb347; color: #ffd9a0; }
+.stage-label.b4-phone.ring { border-color: #7ee081; color: #c9f5cc; }
+.stage-label.b4-unit { font-size: 10.5px; font-family: var(--mono); border-color: #6fd3ff; }
+.stage-label.b4-unit.on { border-color: #ff8a5a; color: #ffd2bf; }
+
+.hud-panel.b4-hud { max-width: 340px; gap: 5px; padding: 8px 10px; }
+.hud-panel.b4-hud .hud-readout { font-size: 12px; }
+.b4-row { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.b4-row .btn { padding: 3px 9px; font-size: 12px; }
+.b4-status { font-size: 12.5px; color: var(--brass-2, #e2c37a); }
+.b4-hint { font-size: 11px; color: var(--panel-dim); line-height: 1.35; }
+.b4-msg { font-family: var(--mono); font-size: 11.5px; color: var(--panel-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 318px; }
+.b4-rows { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px; font-family: var(--mono); font-size: 10px; }
+.b4-rows span { text-align: center; border: 1px solid var(--panel-line); border-radius: 3px; color: var(--panel-dim); }
+.b4-rows span.ringing { border-color: #7ee081; color: #c9f5cc; }
+.b4-rows span.talking { border-color: #ffb347; color: #ffd9a0; background: rgba(255, 179, 71, 0.15); }
+.b4-rows span.busy { border-color: #ff8a7a; color: #ffb4a8; }
+
+.b4-code { display: flex; flex-direction: column; gap: 14px; max-width: 1080px; }
+.b4-code .b4-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 10px 26px; align-items: start; }
+.b4-code table { border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+.b4-code td, .b4-code th { border: 1px solid var(--panel-line); padding: 2px 8px; text-align: left; }
+.b4-code th { color: var(--brass); font-weight: 500; }
+.b4-code select { font-family: var(--mono); font-size: 12px; }
+.b4-code p { font-size: 13px; line-height: 1.5; margin: 0; }
+.b4-code .b4-steps { font-family: var(--mono); font-size: 12px; line-height: 1.6; }
+.b4-code .b4-steps .now { color: #ff8a5a; }

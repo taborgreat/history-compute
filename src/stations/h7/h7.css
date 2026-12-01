@@ -1,0 +1,6 @@
+/* H7's labels and Code lens. */
+.h7-machine { font-size: 11px; padding: 2px 6px; border-radius: 3px; background: rgba(20, 18, 15, 0.86); color: #e8e2d6; white-space: pre; line-height: 1.3; text-align: center; }
+.h7-frame { font: 11px ui-monospace, Consolas, monospace; padding: 2px 6px; border-radius: 3px; background: rgba(16, 32, 44, 0.9); color: #cfe8ff; white-space: nowrap; }
+.h7-row { display: flex; gap: 6px; margin: 6px 0; flex-wrap: wrap; }
+.h7-hint { font-size: 12px; line-height: 1.45; color: var(--panel-dim, #a8a196); margin: 2px 0 8px; max-width: 640px; }
+.h7-status { font-size: 12px; color: var(--panel-dim, #8d877c); margin-top: 6px; }

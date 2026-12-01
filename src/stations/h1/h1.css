@@ -1,0 +1,26 @@
+/* H1's Code lens and HUD. */
+.h1-code { display: flex; flex-direction: column; gap: 12px; }
+.h1-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .h1-cols { grid-template-columns: 1fr; } }
+.h1-table { border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.h1-table th, .h1-table td { padding: 2px 8px; border-bottom: 1px solid var(--panel-line, #2f2b26); text-align: left; }
+.h1-table td.mono, .h1-table th { text-align: center; }
+.h1-table td:first-child, .h1-table th:first-child { text-align: left; }
+.h1-best { color: #7ee081; font-weight: 700; }
+.h1-dead { opacity: 0.4; text-decoration: line-through; }
+.h1-note { font-size: 12px; color: var(--panel-dim, #8d877c); margin: 4px 0; max-width: 60ch; }
+.h1-links { display: flex; flex-wrap: wrap; gap: 4px; }
+.h1-links .h1-cut { border-color: #ff5a5a; color: #ff8f8f; }
+
+/* the HUD: the reassembly shelf at H */
+.h1-shelf { display: flex; flex-wrap: wrap; gap: 3px; max-width: 300px; margin: 4px 0; }
+.h1-slot { width: 24px; height: 18px; border-radius: 3px; font: 10px ui-monospace, Consolas, monospace; display: flex; align-items: center; justify-content: center; border: 1px solid #4a453d; color: #8d877c; }
+.h1-slot.held { border-color: #ffb347; color: #1b1712; }
+.h1-slot.done { border-color: transparent; color: #1b1712; }
+.h1-text { font: 12px ui-monospace, Consolas, monospace; max-width: 300px; white-space: pre-wrap; word-break: break-word; color: var(--panel-ink, #e8e2d6); }
+.h1-hint { font-size: 11px; color: var(--panel-dim, #8d877c); max-width: 300px; margin-top: 4px; }
+.h1-tag { font-size: 10px; padding: 1px 4px; border-radius: 3px; background: rgba(20, 18, 15, 0.78); color: #e8e2d6; white-space: nowrap; }
+.h1-table-tag { font: 10px ui-monospace, Consolas, monospace; padding: 2px 4px; border-radius: 3px; background: rgba(20, 18, 15, 0.85); color: #e8e2d6; white-space: pre; line-height: 1.25; }
+.h1-cut-tag { font-size: 11px; color: #ff8f8f; background: rgba(40, 10, 10, 0.8); padding: 1px 5px; border-radius: 3px; }
+.h1-panel { max-width: 250px; }
+.h1-panel .h1-shelf, .h1-panel .h1-text, .h1-panel .h1-hint { max-width: 230px; }

@@ -1,0 +1,5 @@
+/* Labels for the switchboard's part view. */
+.stage-label.sb-number { font-family: var(--mono); font-size: 10.5px; padding: 0 4px; background: rgba(240, 226, 196, 0.92); color: #2b2117; border-color: #8a6a2c; }
+.stage-label.sb-tag { font-size: 10.5px; }
+.stage-label.sb-cord { font-size: 10px; color: #e9dcc0; background: rgba(20, 18, 15, 0.55); }
+.stage-label.sb-hint { font-size: 10px; color: #e9dcc0; background: rgba(20, 18, 15, 0.55); }

@@ -1,0 +1,27 @@
+/* C4's HUD and Code lens. Everything else uses the shared .hud-* and ctl-* classes. */
+.hud-panel.c4-hud { max-width: 360px; gap: 5px; padding: 8px 10px; }
+.hud-panel.c4-hud .hud-readout { font-size: 12px; }
+.c4-row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: 12px; }
+.c4-row .btn.small { padding: 3px 8px; font-size: 12px; }
+.c4-col { width: 48px; padding: 2px 4px; font-size: 12px; background: rgba(0, 0, 0, 0.3); color: var(--panel-ink, #eee); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 4px; }
+.c4-hint { font-size: 11px; color: var(--panel-dim, #aaa); line-height: 1.35; }
+.stage-label.c4-tag { font-size: 10.5px; }
+.stage-label.c4-rack { font-size: 9.5px; padding: 1px 5px; opacity: 0.9; }
+
+.c4-code { display: flex; flex-direction: column; gap: 12px; max-width: 1500px; }
+.c4-code .c4-cols { display: grid; grid-template-columns: minmax(520px, 1.25fr) minmax(380px, 1fr); gap: 8px 26px; align-items: start; }
+@media (max-width: 1100px) { .c4-code .c4-cols { grid-template-columns: 1fr; } }
+.c4-code .ctl-section { max-width: none; }
+.c4-code p { font-size: 13px; line-height: 1.5; margin: 4px 0; }
+.c4-code h5 { margin: 10px 0 4px; font-size: 12.5px; color: var(--panel-dim, #aaa); font-weight: 600; }
+.c4-code .c4-note { font-size: 12px; color: var(--panel-dim, #aaa); }
+.c4-code .c4-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.c4-code .c4-tools input[type='number'] { width: 58px; }
+.c4-code .c4-wires { font-size: 11.5px; line-height: 1.5; margin: 0; padding-left: 22px; max-height: 260px; overflow: auto; }
+.c4-code .c4-scroll { max-height: 220px; overflow: auto; border-radius: 6px; }
+.c4-code .c4-scroll.tall { max-height: 340px; }
+.c4-code pre { margin: 0; font-size: 11px; line-height: 1.35; white-space: pre; background: rgba(0, 0, 0, 0.22); padding: 6px 8px; border-radius: 6px; }
+.c4-code .c4-report { background: #f3efe3; color: #1f2226; }
+.c4-code .c4-pockets { font-size: 11.5px; color: var(--panel-dim, #aaa); }
+.c4-code .c4-table { border-collapse: collapse; font-size: 12px; margin-bottom: 6px; }
+.c4-code .c4-table th, .c4-code .c4-table td { padding: 2px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); text-align: left; }

@@ -1,0 +1,22 @@
+/* D1b's own bits. Everything else uses the shared .hud-*, .ctl-* and .stage-label classes. */
+.hud-panel.d1b-hud { max-width: 290px; gap: 4px; padding: 8px 10px; }
+.hud-panel.d1b-hud .hud-readout { font-size: 12px; }
+.d1b-buttons { display: flex; gap: 6px; flex-wrap: wrap; }
+.d1b-legend-body { display: flex; flex-direction: column; gap: 3px; font-size: 12px; max-width: 330px; }
+.d1b-legend-body .sw { display: inline-block; width: 12px; height: 9px; margin-right: 6px; vertical-align: -1px; border-radius: 2px; }
+.d1b-legend-body .sw.stroke { width: 3px; background: #e9dcc0; border-radius: 1px; margin-right: 13px; }
+.stage-label.d1b-tag { font-size: 11px; }
+.stage-label.d1b-rule-tag { font-family: var(--mono); font-size: 11.5px; border-color: #f0c86a; color: #ffe3a3; white-space: nowrap; }
+.stage-label.d1b-region { font-size: 11px; border-width: 1px; white-space: nowrap; }
+
+.d1b-code { display: flex; flex-direction: column; gap: 12px; max-width: 1100px; }
+.d1b-code .d1b-cols { display: grid; grid-template-columns: minmax(420px, 1.25fr) minmax(320px, 1fr); gap: 8px 28px; align-items: start; }
+.d1b-code .ctl-section { max-width: none; }
+.d1b-code .d1b-status { font-size: 13px; line-height: 1.5; }
+.d1b-code .d1b-status .bad { color: #ff8a7a; }
+.d1b-code .d1b-status .ok { color: #7ee081; }
+.d1b-code .d1b-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+.d1b-code .d1b-input { width: 100%; box-sizing: border-box; font-family: var(--mono); font-size: 12.5px; padding: 4px 6px; }
+.d1b-code .d1b-enc { font-family: var(--mono); font-size: 12px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; color: var(--panel-ink, #e9dcc0); }
+.d1b-code .d1b-enc b { color: var(--brass-2, #f0c86a); font-weight: 600; }
+.d1b-code .d1b-note { font-size: 12px; color: var(--panel-dim, #a89f8f); line-height: 1.45; }

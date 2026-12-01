@@ -1,0 +1,22 @@
+/* D5's own bits. Everything else uses the shared classes. */
+.stage-label.d5-tag { font-size: 10.5px; padding: 1px 6px; }
+.stage-label.d5-title { font-size: 12px; font-weight: 600; letter-spacing: 0.03em; }
+.stage-label.d5-wire { font-size: 10px; padding: 0 5px; color: #f0d58a; }
+.stage-label.d5-lamp-on { border-color: #ff7a3a; color: #ffd0b0; }
+.stage-label.tube-tag { font-size: 10px; padding: 0 5px; }
+.stage-label.ff-neon-tag { font-size: 10px; padding: 0 4px; color: #f0d58a; background: rgba(20, 16, 12, 0.6); }
+.stage-label.ff-term-tag { font-size: 9.5px; padding: 0 4px; opacity: 0.85; }
+.hud-panel.d5-hud { max-width: 300px; gap: 4px; padding: 8px 10px; }
+.hud-panel.d5-hud .hud-readout { font-size: 12px; }
+.d5-legend { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.d5-legend span.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.d5-code { display: flex; flex-direction: column; gap: 14px; max-width: 1200px; }
+.d5-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 6px 28px; align-items: start; }
+.d5-cols .ctl-section { max-width: none; }
+.d5-readout { font-size: 13px; color: var(--brass-2); margin-top: 6px; line-height: 1.45; }
+.d5-p { font-size: 12.5px; line-height: 1.5; margin: 4px 0 8px; }
+.d5-faces { display: flex; flex-direction: column; gap: 3px; margin-top: 8px; font-size: 12px; }
+.d5-face-row { display: grid; grid-template-columns: 64px 1.3fr 1.6fr 1.1fr 0.9fr; gap: 8px; color: var(--panel-dim); }
+.d5-face-row.head { font-weight: 600; color: var(--panel-ink); }
+.d5-face-row.on { color: var(--panel-ink); }
+.d5-figs p { margin: 4px 0; }

@@ -1,0 +1,35 @@
+/* D2's own bits. Everything else uses the shared classes. */
+.stage-label.d2-place { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #d8cdb6; background: rgba(20, 18, 15, 0.55); }
+.stage-label.d2-line { font-size: 11px; border-color: #ffb347; color: #ffe0b0; }
+.hud-panel.d2-hud { max-width: 300px; gap: 4px; padding: 8px 10px; }
+.hud-panel.d2-hud .hud-readout { font-size: 12px; }
+.hud-panel.d2-help { max-width: 220px; padding: 7px 10px; }
+.d2-help-text { font-size: 11.5px; color: var(--panel-dim); line-height: 1.4; }
+.d2-legend { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.d2-legend span.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.d2-code { display: flex; flex-direction: column; gap: 14px; max-width: 1100px; }
+.d2-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 6px 28px; align-items: start; }
+.d2-cols .ctl-section { max-width: none; }
+.d2-summary { font-size: 12.5px; margin: 4px 0 8px; }
+.d2-lamps { display: flex; flex-direction: column; gap: 10px; }
+.d2-lamp { border: 1px solid var(--panel-line); border-radius: 8px; padding: 8px 10px; background: var(--panel-2); }
+.d2-lamp-head { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.d2-dot { width: 10px; height: 10px; border-radius: 50%; background: #3a352d; border: 1px solid #5a5246; display: inline-block; }
+.d2-dot.on { background: #ffd27a; border-color: #ffd27a; box-shadow: 0 0 8px #ffc861; }
+.d2-expr { font-size: 18px; margin: 6px 0 2px; color: var(--brass-2); }
+.d2-raw { font-size: 12px; }
+.d2-small { font-size: 11.5px; }
+.d2-note { color: #9fd4ff; font-size: 12px; }
+.d2-bad { color: #ff8a7a; font-size: 12px; }
+.d2-truth { border-collapse: collapse; margin-top: 6px; font-size: 12px; }
+.d2-truth th, .d2-truth td { padding: 1px 8px; border-bottom: 1px solid var(--panel-line); text-align: center; }
+.d2-truth tr.on td:last-child { color: #ffd27a; font-weight: 600; }
+.d2-check { display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
+.d2-check .ok { color: #7ee081; }
+.d2-check .no { color: var(--panel-dim); }
+.d2-drawer { display: flex; flex-direction: column; gap: 6px; }
+.d2-preset-row { display: grid; grid-template-columns: 230px 1fr; gap: 10px; align-items: baseline; font-size: 12px; }
+.d2-preset { text-align: left; }
+.d2-wires { display: flex; flex-direction: column; gap: 2px; max-height: 260px; overflow: auto; font-size: 12px; }
+.d2-wire { display: flex; gap: 6px; align-items: center; }
+.d2-wire .btn { padding: 0 6px; margin-left: auto; }

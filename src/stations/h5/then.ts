@@ -1,0 +1,31 @@
+/** H5's Then panel: the Bell 103, acoustic couplers, every simplification, and the sources. */
+import type { StationThen } from '../../contracts/station';
+
+export const THEN: StationThen = {
+  notes: [
+    'The telephone network was built for voices: from the handset to the far handset it carried sound between about 300 and 3,400 cycles a second, and nothing else. To send bits over it, they had to become sound. The Bell System’s data sets did that under the name DATA-PHONE: the 101 (1958), at 110 bits a second, and then the 103A, introduced in 1962–63, at up to 300 bits a second over an ordinary dialled call.',
+    'The 103 was the first commercial modem to send in both directions at once (full duplex) with frequency-shift keying: the set that placed the call sends 1070 Hz for a space (0) and 1270 Hz for a mark (1); the set that answers sends 2025 and 2225 Hz. Different tone pairs, so the two directions share one pair of wires without getting in each other’s way. The answering set’s first sound is its mark tone, 2225 Hz: the whistle that told a person to put the handset down, or into a coupler. The modem knows nothing of characters: it turns the line level into a tone at every moment. The characters are start-stop, exactly as a teleprinter’s.',
+    'Early modems were wired in by the telephone company, which allowed nothing else on its lines. An acoustic coupler needed no wiring at all: you pressed the handset into two rubber cups, a loudspeaker in one played the tones into the mouthpiece and a microphone in the other listened at the earpiece. The courts had already ruled, in Hush-A-Phone v. United States (1956), that AT&T could not forbid harmless devices that simply sat on a telephone. Robert Weitbrecht, a deaf physicist, built an acoustic coupler in 1963–64 so that deaf people could type to each other on teletypewriters over the telephone; John van Geen at the Stanford Research Institute patented couplers in 1966, and Livermore Data Systems sold one from 1968, the year of the FCC’s Carterfone decision. With a coupler, any telephone anywhere could reach a computer.',
+    'At 300 bits a second, with ten units to a character, a modem carries 30 characters a second: three times a Model 33, and fast enough for a glass terminal like DEC’s VT05 (1970). Noise on the line, the clicks of old switches and crackle and moments when the line dropped out, garbled the tones, and the garbled tones printed as wrong characters, or as characters nobody typed.',
+  ],
+  simplifications: [
+    'The modems are computed as sound, at the telephone’s 8,000 samples a second in blocks of 10 ms: the received data comes out 10 ms after its tone (a real 103’s filters delayed it a few milliseconds).',
+    'The receiver is the bench’s: two band-pass sections around its tone pair, then two detectors that measure each tone over one bit’s time and a slicer that picks the stronger (a non-coherent detector). The 103A used a limiter and a frequency discriminator. Its carrier detector believes a tone after 150 ms and gives it up after 120 ms without one; the answering set waits 2 s before its tone. These times are assumed.',
+    'The line: the far tone arrives as strong as your own modem’s tone leaks back into its receiver (no line loss is modelled). The noise is hiss at a set signal-to-noise ratio, clicks of 1–5 ms and drop-outs of 20–80 ms at the rates each setting gives (quiet, crackly, noisy, a thunderstorm). The rates and sizes are assumed, chosen by ear and by the garbling they cause. The coupler’s acoustics (the handset’s carbon transmitter, the room’s own noise) are not modelled.',
+    'The exchange is a stand-in: it counts your dial pulses (the carried dial and its pulse counter), takes 2.5 s to set up the call (assumed), and plays the precise tone plan’s dial tone (350 + 440 Hz), ringing tone (440 + 480 Hz, 2 s on and 4 s off) and busy tone; the precise tone plan came into use in the 1960s and older exchanges had other tones. The computer’s data set answers on the first ring.',
+    'The computer is a stand-in: a "message service" that echoes every character, takes a message ended by an empty line, and prints it on its console, a Model 33. Its telephone number, 555-3100, is made up.',
+    'The terminal is a DEC VT05 (1970) at 300 baud, the top speed of the VT05A: start, eight data units, stop, as the bench’s glass terminals frame them. Couplers of the 1960s were mostly used with Model 33s at 110 baud; the 103 carries either, since it only follows the line’s level.',
+    'The telephone is the bench’s own desk set with its handset (the telephone part has only the candlestick so far); the dial on it is the carried dial. While the handset is at your ear the figure holds it.',
+    'The VT05, the coupler, the telephone and the Model 33 are real size; the computer and the exchange are scale models; the people are figurines.',
+  ],
+  sources: [
+    'Bell System, "Data Set 103A Type" (Bell System Practices, 1961): "up to 300 bauds" in DATA-PHONE service over the message network; and AT&T, "Data Set 103A" DATA-PHONE brochure, March 1963 (Telephone Collectors International library; Computer History Museum catalogue 102649978).',
+    'The Bell 103 tone pairs, as used ever since ("Bell 103 modulation"): originate mark 1270 Hz, space 1070 Hz; answer mark 2225 Hz, space 2025 Hz; ITU-T Recommendation V.21 is the close European cousin (980/1180, 1650/1850 Hz).',
+    'Hush-A-Phone Corp. v. United States, 238 F.2d 266 (D.C. Cir. 1956); Use of the Carterfone Device in Message Toll Telephone Service, 13 F.C.C.2d 420 (1968).',
+    'R. H. Weitbrecht, U.S. Patent 3,507,997 (filed 1966, issued 1970); H. G. Lang, A Phone of Our Own: The Deaf Insurrection Against Ma Bell (Gallaudet University Press, 2000).',
+    'SRI International, "Acoustic coupler" (its history of John van Geen’s couplers, patented 1966).',
+    'U.S. Congress, Office of Technology Assessment, Technology and Handicapped People (1982), chapter on telecommunication devices for the deaf.',
+    'Digital Equipment Corporation, VT05 Alphanumeric Display Terminal Reference Manual (1970): speeds, the capitals-only display (via the terminal system).',
+    'AT&T, Notes on Distance Dialing (1968) and Notes on the Network (1980): the call progress tones of the precise tone plan.',
+  ],
+};

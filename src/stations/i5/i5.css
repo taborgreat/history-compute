@@ -1,0 +1,47 @@
+.i5-file {
+  font: 12px/1.35 ui-monospace, Consolas, monospace;
+  background: rgba(0, 0, 0, 0.28);
+  border-radius: 4px;
+  padding: 6px 8px;
+  margin: 4px 0 8px;
+  white-space: pre;
+  overflow-x: auto;
+}
+.i5-dim {
+  opacity: 0.75;
+  font-size: 12px;
+  margin: 2px 0 4px;
+}
+.i5-sub {
+  font-weight: 600;
+  margin-top: 6px;
+  font-size: 12px;
+}
+.i5-table {
+  border-collapse: collapse;
+  font-size: 12px;
+  width: 100%;
+}
+.i5-table td,
+.i5-table th {
+  text-align: left;
+  padding: 2px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  vertical-align: top;
+}
+.i5-mono {
+  font-family: ui-monospace, Consolas, monospace;
+  white-space: pre;
+}
+.i5-hint {
+  font-size: 12px;
+  line-height: 1.35;
+  margin-bottom: 6px;
+  max-width: 330px;
+}
+.i5-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
